@@ -167,10 +167,11 @@
             </div>
           </div>
           <div class="timeline">
-            <div class="timeline-item in-progress">
-              <div class="meta mono">JUL 2026 — DEC 2026 · IN PROGRESS</div>
+            <div class="timeline-item">
+              <div class="meta mono">JUL 2026 — DEC 2026 · COMPLETED</div>
               <h3>DEPI — Infrastructure & Security Track</h3>
-              <p style="color:var(--muted);font-size:14px">Vulnerability Analyst & Penetration Tester. Networking fundamentals, network/web/Android penetration testing and prompt engineering.</p>
+              <p style="color:var(--muted);font-size:14px">Completed the Vulnerability Analyst & Penetration Tester track, covering networking fundamentals, network/web/Android penetration testing and prompt engineering.</p>
+              <span class="score">TRAINING COMPLETED · CERTIFICATE PENDING ISSUANCE</span>
             </div>
             <div class="timeline-item in-progress">
               <div class="meta mono">IN PROGRESS · 101.5 HOURS</div>
@@ -220,6 +221,23 @@
         </div>
 
         <div class="projects" id="projectGrid">
+          <article class="project" tabindex="0" role="link" aria-label="Open HashCrypt project" data-category="security pentest" data-search="hashcrypt hash identification password auditing python rust astro dashboard dictionary brute force hashlist cryptography cybersecurity">
+            <div class="project-media hashcrypt-media">
+              <div class="media-code"><b>HASHCRYPT / SECURITY TOOLKIT</b>HASH IDENTIFICATION / PASSWORD AUDITING<br>PYTHON · ASTRO · EXPERIMENTAL RUST</div>
+            </div>
+            <span class="tag">Cybersecurity Toolkit</span>
+            <h3>HashCrypt — Hash Identification & Password-Auditing Toolkit</h3>
+            <p>Developed a practical toolkit for identifying hash formats and performing bounded dictionary and brute-force candidate searches in authorized lab environments. Includes a CLI, Astro dashboard, mixed-algorithm hashlist workflows, SQLite audit history and an experimental Rust backend. HashCrypt verifies candidate values; it does not decrypt hashes.</p>
+            <div class="mini-grid chips"><span class="chip">Python</span><span class="chip">Rust</span><span class="chip">Astro</span><span class="chip">Flask</span><span class="chip">SQLite</span></div>
+            <div class="project-actions">
+              <button class="details" data-project="hashcrypt">VIEW CASE STUDY →</button>
+              <a class="repo-link" href="https://github.com/abdelrhman-elmsawy/HashCrypt" target="_blank" rel="noopener">GITHUB ↗</a>
+              <a class="repo-link" href="https://abdelrhman-elmsawy.github.io/HashCrypt/" target="_blank" rel="noopener">LIVE SITE ↗</a>
+            </div>
+            <div class="project-meta"><span>STACK</span><b>PYTHON · ASTRO · RUST · SQLITE</b></div>
+            <div class="project-footer"><span class="mono" style="font-size:10px;color:var(--muted)">OPEN SOURCE PROJECT</span><span class="mono" style="font-size:9px;color:var(--cyan)">AUTHORIZED SECURITY LABS</span></div>
+          </article>
+
           <article class="project" data-project-file="project-2.pdf" tabindex="0" role="link" aria-label="Open Network Infrastructure and ACL Configuration project" data-category="network security" data-search="network security implementation firewall access control threats mitigation documentation">
             <div class="project-media">
               <div class="media-code"><b>NETWORK SECURITY</b>FIREWALL / ACL / THREAT MITIGATION<br>CONTROLLED LAB · CASE STUDY</div>
@@ -408,11 +426,11 @@ Controlled environment ready. Choose a workflow command.</div>
         <div class="eyebrow">// 03 / training</div>
         <h2 class="section-title">Training & <span>Certifications</span></h2>
         <div class="training-grid">
-          <article class="training in-progress">
+          <article class="training certificate-card completed">
             <div class="training-top"><h3>DEPI Round 5 — Infrastructure & Security</h3><span class="period">JUL–DEC 2026</span></div>
-            <div class="issuer">MINISTRY OF COMMUNICATIONS & IT · IN PROGRESS</div>
-            <p>Vulnerability Analyst & Penetration Tester track covering networking fundamentals, network penetration testing, web application penetration testing, Android penetration testing and prompt engineering.</p>
-            <span class="score">CAPSTONE IN PROGRESS</span>
+            <div class="issuer">MINISTRY OF COMMUNICATIONS & IT · COMPLETED</div>
+            <p>Completed the Vulnerability Analyst & Penetration Tester track, covering networking fundamentals, network penetration testing, web application penetration testing, Android penetration testing and prompt engineering.</p>
+            <span class="score">TRAINING COMPLETED · CERTIFICATE PENDING ISSUANCE</span>
           </article>
           <article class="training in-progress">
             <div class="training-top"><h3>Red Teaming, Ethical Hacking, Bug Hunting & Penetration Test</h3><span class="period">IN PROGRESS</span></div>
@@ -632,7 +650,7 @@ Controlled environment ready. Choose a workflow command.</div>
       ["log-info","[enum] reconnaissance + enumeration"],
       ["log-ok","[tool] Nmap / Wireshark / Burp Suite / Metasploit"],
       ["log-warn","[lab] controlled penetration-testing environment"],
-      ["log-ok","[train] DEPI Infrastructure & Security — IN PROGRESS"],
+      ["log-ok","[train] DEPI Infrastructure & Security — COMPLETED / CERTIFICATE PENDING"],
       ["log-info","[focus] cybersecurity / network security / networking"],
       ["log-ok","[ready] expertise · projects · services · lab available"],
       ["log-dim","[sys] session active ▋"]
@@ -668,6 +686,7 @@ Controlled environment ready. Choose a workflow command.</div>
 
     // Project details modal
     const projectData={
+      hashcrypt:{tag:"CYBERSECURITY TOOLKIT",title:"HashCrypt — Hash Identification & Password-Auditing Toolkit",text:"An open-source toolkit built primarily with Python for hash-format identification and bounded password-auditing workflows in coursework, controlled labs and explicitly authorized assessments. It compares candidate values against supplied hashes; it does not decrypt hashes.",list:["Hash identification using format markers, digest length and character composition.","Bounded dictionary and brute-force candidate searches, including mixed-algorithm hashlists.","CLI and Astro + React dashboard with local Flask serving and SQLite audit history.","Experimental Rust backend for selected asynchronous workflows."],tools:["Python","Rust","Astro + React","Flask","SQLite"],repo:"https://github.com/abdelrhman-elmsawy/HashCrypt"},
       security:{tag:"NETWORK SECURITY",title:"Network Security Implementation",text:"A Cisco Packet Tracer network implementation covering IP addressing, routing, DHCP, NAT and ACL-based access control.",list:["Configured firewall and access-control concepts in a simulated environment.","Identified common security threats and applied basic mitigation strategies.","Produced technical documentation covering design, configurations and testing results."],tools:["Firewall","ACL","Access Control","Threat Mitigation"],repo:""},
       network:{tag:"NETWORK INFRASTRUCTURE",title:"Enterprise Network Design",text:"A hands-on Cisco Packet Tracer implementation covering IP addressing, DHCP, OSPF routing, SSH/Telnet access and device security.",list:["Applied subnetting, VLAN segmentation, DHCP and OSPF.","Implemented NAT/PAT, SSH/Telnet, ACLs, Port Security and DHCP Snooping concepts.","Validated connectivity and performed troubleshooting for reliable communication."],tools:["Cisco Packet Tracer","VLAN","OSPF","NAT/PAT","ACL","DHCP"],repo:""},
       pentest:{tag:"SECURITY LAB",title:"Network Security & Pentesting Lab",text:"A controlled lab for practicing reconnaissance, enumeration, vulnerability assessment and basic exploitation workflows.",list:["Used Nmap and Wireshark for network discovery and traffic analysis.","Practiced simulated web/network security testing with Burp Suite and Metasploit.","Documented findings, testing results and basic remediation recommendations."],tools:["Nmap","Wireshark","Burp Suite","Metasploit","Kali Linux"],repo:""}
