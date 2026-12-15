@@ -685,3 +685,7 @@
       *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
       .reveal{opacity:1;transform:none}
     }
+
+/* HashCrypt featured project */
+.hashcrypt-media{background:radial-gradient(circle at 78% 20%,rgba(0,255,136,.16),transparent 34%),linear-gradient(135deg,#07110d,#0b1d16 58%,#050907);}
+.hashcrypt-media .media-code{border-left:2px solid var(--green,#00ff88);}
