@@ -14,6 +14,7 @@ This repository contains the source code and public portfolio assets for my pers
 - Network Security
 - Vulnerability Assessment
 - Penetration Testing
+- Software Development & Numerical Computing (selected project work)
 - Routing & Switching
 - Firewall and Access-Control Concepts
 
@@ -22,6 +23,7 @@ This repository contains the source code and public portfolio assets for my pers
 **Networking:** TCP/IP, Subnetting, VLANs, OSPF, DHCP, NAT/PAT, ACLs, SSH/Telnet  
 **Security:** Vulnerability Assessment, Network Security, Web Security Fundamentals  
 **Tools:** Nmap, Wireshark, Burp Suite, Metasploit, Cisco Packet Tracer, Cisco ASA  
+**Software & Testing:** JavaScript, React, Vite, Math.js, Playwright, GitHub Actions  
 **Labs:** Kali Linux, VMware, GNS3, EVE-NG
 
 ## Portfolio Content
@@ -39,6 +41,15 @@ This repository contains the source code and public portfolio assets for my pers
 - [Network Infrastructure Project Report](https://abdelrhman-elmsawy.github.io/project-1.pdf)
 - [Network Security Project Report](https://abdelrhman-elmsawy.github.io/project-2.pdf)
 - [CV / Resume](https://abdelrhman-elmsawy.github.io/cv.pdf)
+- [Numera — Live Application](https://abdelrhman-elmsawy.github.io/Numera/)
+- [Numera — GitHub Repository](https://github.com/abdelrhman-elmsawy/Numera)
+
+## Additional Software Project
+
+**Numera — Numerical Analysis & Computing Workspace** is a browser-based application for solving ODE initial-value problems and rectangular elliptic Poisson/Laplace PDEs. It includes Euler, Heun, Runge–Kutta, Taylor, finite-difference and Gauss–Seidel methods, with interactive results and automated testing.
+
+- Live application: https://abdelrhman-elmsawy.github.io/Numera/
+- Source code: https://github.com/abdelrhman-elmsawy/Numera
 
 ## Tech Stack
 
