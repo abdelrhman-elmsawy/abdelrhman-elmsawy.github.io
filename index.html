@@ -7,10 +7,10 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="description" content="Abdelrhman Elmsawy — Communications & Computer Engineering professional focused on Networking, Network Security and Penetration Testing.">
+  <meta name="description" content="Abdelrhman Elmsawy — Vulnerability Analyst, Penetration Testing and Network Security, with practical networking and software engineering projects.">
   <meta name="author" content="Abdelrhman Elmsawy">
   <meta property="og:title" content="Abdelrhman Elmsawy | Network Security & Pentesting">
-  <meta property="og:description" content="Portfolio of Abdelrhman Elmsawy — Networking, Network Security, Vulnerability Assessment and Penetration Testing.">
+  <meta property="og:description" content="Portfolio of Abdelrhman Elmsawy — Network Security, Vulnerability Assessment, Penetration Testing, and selected software projects.">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://abdelrhman-elmsawy.github.io/">
   <meta property="og:url" content="https://abdelrhman-elmsawy.github.io/">
@@ -217,6 +217,7 @@
             <button class="filter" data-filter="network">NETWORK</button>
             <button class="filter" data-filter="security">SECURITY</button>
             <button class="filter" data-filter="pentest">PENTEST</button>
+            <button class="filter" data-filter="software">SOFTWARE</button>
           </div>
           <input class="search" id="projectSearch" type="search" placeholder="Search projects or tools…" aria-label="Search projects">
         </div>
@@ -237,6 +238,23 @@
             </div>
             <div class="project-meta"><span>STACK</span><b>PYTHON · ASTRO · RUST · SQLITE</b></div>
             <div class="project-footer"><span class="mono" style="font-size:10px;color:var(--muted)">OPEN SOURCE PROJECT</span><span class="mono" style="font-size:9px;color:var(--cyan)">AUTHORIZED SECURITY LABS</span></div>
+          </article>
+
+          <article class="project" tabindex="0" role="link" data-project-live="https://abdelrhman-elmsawy.github.io/Numera/" aria-label="Open Numera numerical analysis project" data-category="software" data-search="numera numerical analysis numerical computing ode pde euler heun runge kutta rk2 rk4 taylor finite difference gauss seidel react javascript vite mathjs playwright">
+            <div class="project-media numera-media">
+              <div class="media-code"><b>NUMERA / NUMERICAL COMPUTING</b>ODE INITIAL-VALUE SOLVERS / ELLIPTIC PDEs<br>REACT · VITE · MATH.JS</div>
+            </div>
+            <span class="tag">Software Engineering / Numerical Computing</span>
+            <h3>Numera — Numerical Analysis & Computing Workspace</h3>
+            <p>Built a browser-based numerical computing workspace for scalar ODE initial-value problems and rectangular elliptic Poisson/Laplace PDEs. Includes Euler, Heun, RK2, RK4, Taylor methods, five-point finite differences and Gauss–Seidel iteration with residual monitoring.</p>
+            <div class="mini-grid chips"><span class="chip">React</span><span class="chip">JavaScript</span><span class="chip">Vite</span><span class="chip">Math.js</span><span class="chip">Playwright</span></div>
+            <div class="project-actions">
+              <button class="details" data-project="numera">VIEW CASE STUDY →</button>
+              <a class="repo-link" href="https://github.com/abdelrhman-elmsawy/Numera" target="_blank" rel="noopener">GITHUB ↗</a>
+              <a class="repo-link" href="https://abdelrhman-elmsawy.github.io/Numera/" target="_blank" rel="noopener">LIVE SITE ↗</a>
+            </div>
+            <div class="project-meta"><span>STACK</span><b>REACT · JAVASCRIPT · VITE · MATH.JS</b></div>
+            <div class="project-footer"><span class="mono" style="font-size:10px;color:var(--muted)">OPEN SOURCE PROJECT</span><span class="mono" style="font-size:9px;color:var(--cyan)">MIT LICENSE</span></div>
           </article>
 
           <article class="project" data-project-file="project-2.pdf" tabindex="0" role="link" aria-label="Open Network Infrastructure and ACL Configuration project" data-category="network security" data-search="network security implementation firewall access control threats mitigation documentation">
@@ -416,6 +434,13 @@ Controlled environment ready. Choose a workflow command.</div>
               <div class="skill">Wireshark</div><div class="skill">Nmap</div><div class="skill">Burp Suite</div><div class="skill">Metasploit</div>
               <div class="skill">Kali Linux</div><div class="skill">Cisco Packet Tracer</div><div class="skill">Linux</div><div class="skill">Windows</div>
               <div class="skill">Python <small>Basic</small></div><div class="skill">Bash <small>Basic</small></div><div class="skill">PHP</div><div class="skill">MySQL</div>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Software Development</h3>
+            <div class="skill-list">
+              <div class="skill">JavaScript</div><div class="skill">React</div><div class="skill">Vite</div>
+              <div class="skill">Math.js</div><div class="skill">Playwright</div><div class="skill">GitHub Actions</div>
             </div>
           </div>
         </div>
@@ -679,8 +704,8 @@ Controlled environment ready. Choose a workflow command.</div>
     search.oninput=renderProjects;
 
     // Open attached project reports when a project card is clicked
-    document.querySelectorAll('.project[data-project-file]').forEach(card=>{
-      const openProject=()=>window.open(card.dataset.projectFile,'_blank','noopener');
+    document.querySelectorAll('.project[data-project-file], .project[data-project-live]').forEach(card=>{
+      const openProject=()=>window.open(card.dataset.projectFile||card.dataset.projectLive,'_blank','noopener');
       card.addEventListener('click',e=>{if(e.target.closest('button,a,input')) return;openProject()});
       card.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ') && !e.target.closest('button,a,input')){e.preventDefault();openProject()}});
     });
@@ -688,6 +713,7 @@ Controlled environment ready. Choose a workflow command.</div>
     // Project details modal
     const projectData={
       hashcrypt:{tag:"CYBERSECURITY TOOLKIT",title:"HashCrypt — Hash Identification & Password-Auditing Toolkit",text:"An open-source toolkit built primarily with Python for hash-format identification and bounded password-auditing workflows in coursework, controlled labs and explicitly authorized assessments. It compares candidate values against supplied hashes; it does not decrypt hashes.",list:["Hash identification using format markers, digest length and character composition.","Bounded dictionary and brute-force candidate searches, including mixed-algorithm hashlists.","CLI and Astro + React dashboard with local Flask serving and SQLite audit history.","Experimental Rust backend for selected asynchronous workflows."],tools:["Python","Rust","Astro + React","Flask","SQLite"],repo:"https://github.com/abdelrhman-elmsawy/HashCrypt"},
+      numera:{tag:"SOFTWARE / NUMERICAL COMPUTING",title:"Numera — Numerical Analysis & Computing Workspace",text:"A browser-based numerical computing workspace for ordinary differential equation initial-value problems and rectangular elliptic Poisson/Laplace boundary-value problems.",list:["ODE methods: Forward Euler, Modified Euler / Heun, explicit midpoint RK2, classical RK4, and Taylor methods of selectable order 2–8.","Elliptic PDE solver using a five-point finite-difference stencil and lexicographic Gauss–Seidel iteration with residual-based convergence checks.","Step-by-step calculations, iteration tables, solution plots, 2D grid visualization, CSV export and browser print-to-PDF.","Automated numerical regression tests and responsive Playwright browser tests; all calculations run client-side."],tools:["React","JavaScript","Vite","Math.js","Playwright","GitHub Actions"],repo:"https://github.com/abdelrhman-elmsawy/Numera"},
       security:{tag:"NETWORK SECURITY",title:"Network Security Implementation",text:"A Cisco Packet Tracer network implementation covering IP addressing, routing, DHCP, NAT and ACL-based access control.",list:["Configured firewall and access-control concepts in a simulated environment.","Identified common security threats and applied basic mitigation strategies.","Produced technical documentation covering design, configurations and testing results."],tools:["Firewall","ACL","Access Control","Threat Mitigation"],repo:""},
       network:{tag:"NETWORK INFRASTRUCTURE",title:"Enterprise Network Design",text:"A hands-on Cisco Packet Tracer implementation covering IP addressing, DHCP, OSPF routing, SSH/Telnet access and device security.",list:["Applied subnetting, VLAN segmentation, DHCP and OSPF.","Implemented NAT/PAT, SSH/Telnet, ACLs, Port Security and DHCP Snooping concepts.","Validated connectivity and performed troubleshooting for reliable communication."],tools:["Cisco Packet Tracer","VLAN","OSPF","NAT/PAT","ACL","DHCP"],repo:""},
       pentest:{tag:"SECURITY LAB",title:"Network Security & Pentesting Lab",text:"A controlled lab for practicing reconnaissance, enumeration, vulnerability assessment and basic exploitation workflows.",list:["Used Nmap and Wireshark for network discovery and traffic analysis.","Practiced simulated web/network security testing with Burp Suite and Metasploit.","Documented findings, testing results and basic remediation recommendations."],tools:["Nmap","Wireshark","Burp Suite","Metasploit","Kali Linux"],repo:""}
