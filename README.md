@@ -55,6 +55,12 @@ This repository contains the source code and public portfolio assets for my pers
 
 The site is built as a lightweight static website using **HTML, CSS, and browser-side JavaScript**, with a responsive design and GitHub Pages deployment.
 
+## License
+
+The original source code in this repository (HTML, CSS, JavaScript, and authored workflow/configuration files) is licensed under the [MIT License](LICENSE).
+
+The MIT license does **not** cover personal or portfolio materials, including photos, the CV/resume, certificates, reports, project screenshots, logos, personal branding, written portfolio content, or third-party assets. Those materials remain reserved to their respective rights holders unless a separate license or notice says otherwise.
+
 ## Author
 
 **Abdelrhman Elmsawy**  
