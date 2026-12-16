@@ -689,3 +689,7 @@
 /* HashCrypt featured project */
 .hashcrypt-media{background:radial-gradient(circle at 78% 20%,rgba(0,255,136,.16),transparent 34%),linear-gradient(135deg,#07110d,#0b1d16 58%,#050907);}
 .hashcrypt-media .media-code{border-left:2px solid var(--green,#00ff88);}
+
+
+/* Numera project card */
+.numera-media{background:radial-gradient(circle at 78% 22%,rgba(185,239,121,.16),transparent 34%),linear-gradient(135deg,rgba(0,255,136,.08),rgba(0,217,255,.06));}
