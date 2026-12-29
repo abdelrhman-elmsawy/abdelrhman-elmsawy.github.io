@@ -16,18 +16,54 @@ jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       pages: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Verify static site assets and stage clean artifact
+        run: |
+          set -euo pipefail
+          test -f index.html
+          test -f security-research-scout.html
+          test -f 404.html
+          test -f style.css
+          test -f phase5.css
+          test -f app.js
+          test -f theme-init.js
+          test -f .well-known/security.txt
+
+          mkdir -p _site
+          cp -a \
+            index.html \
+            security-research-scout.html \
+            404.html \
+            style.css \
+            phase5.css \
+            app.js \
+            theme-init.js \
+            robots.txt \
+            sitemap.xml \
+            humans.txt \
+            site.webmanifest \
+            .well-known \
+            certificates \
+            *.png \
+            *.svg \
+            *.jpg \
+            *.webp \
+            *.ico \
+            *.pdf \
+            _site/
 
       - name: Configure Pages
-        uses: actions/configure-pages@v6
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
 
       - name: Upload site artifact
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
-          path: .
+          path: _site
 
   deploy:
     needs: build
@@ -41,4 +77,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5

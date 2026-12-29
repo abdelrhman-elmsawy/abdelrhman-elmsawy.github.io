@@ -1,6 +1,11 @@
-/* Phase 5 — final accessibility and mobile override layer. */
+/* Phase 5 — final accessibility, focus, and interaction polish layer (loaded after style.css). */
 :root{--ease-out:cubic-bezier(.22,1,.36,1)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
-:focus-visible{outline:2px solid var(--green);outline-offset:4px;border-radius:6px}::selection{background:rgba(0,255,136,.22);color:var(--text)}
-.nav-links a,.btn,.icon-btn,.menu-btn,.chip{transition-timing-function:var(--ease-out)}.btn:active,.icon-btn:active,.menu-btn:active{transform:translateY(0) scale(.98)}img[loading="lazy"]{content-visibility:auto}
-@media(max-width:700px){.container{width:min(var(--max),calc(100% - 28px))}section{padding:72px 0}.hero-copy-wrap::before{inset:-18px -12px}.btn{min-height:44px}.nav-links a{padding:10px 4px}.hero{padding-top:calc(62px + env(safe-area-inset-top) + 38px)!important;margin-top:0!important}.profile{object-position:center 20%!important}}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:6px}
+::selection{background:rgba(0,255,136,.22);color:var(--text)}
+.nav-links a,.btn,.icon-btn,.menu-btn,.chip,.filter,.command{transition-timing-function:var(--ease-out)}
+.btn:active,.icon-btn:active,.menu-btn:active{transform:translateY(0) scale(.98)}
+img[loading="lazy"]{content-visibility:auto}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto!important}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}

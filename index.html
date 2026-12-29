@@ -3,17 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#07110d">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="description" content="Abdelrhman Elmsawy — Vulnerability Analyst, Penetration Testing and Network Security, with practical networking and software engineering projects.">
   <meta name="author" content="Abdelrhman Elmsawy">
+  <link rel="canonical" href="https://abdelrhman-elmsawy.github.io/">
+  <meta property="og:site_name" content="Abdelrhman Elmsawy — Security Portfolio">
   <meta property="og:title" content="Abdelrhman Elmsawy | Network Security & Pentesting">
   <meta property="og:description" content="Portfolio of Abdelrhman Elmsawy — Network Security, Vulnerability Assessment, Penetration Testing, and selected software projects.">
   <meta property="og:type" content="website">
-  <link rel="canonical" href="https://abdelrhman-elmsawy.github.io/">
   <meta property="og:url" content="https://abdelrhman-elmsawy.github.io/">
+  <meta property="og:image" content="https://abdelrhman-elmsawy.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Abdelrhman Elmsawy — Network Security, Vulnerability Analysis, and Penetration Testing Portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Abdelrhman Elmsawy | Network Security & Pentesting">
+  <meta name="twitter:description" content="Portfolio of Abdelrhman Elmsawy — Network Security, Vulnerability Assessment, Penetration Testing, and selected software projects.">
+  <meta name="twitter:image" content="https://abdelrhman-elmsawy.github.io/og-image.png">
   <title>Abdelrhman Elmsawy | Network Security & Pentesting</title>
   <!-- Favicon / App Icons -->
   <link rel="icon" href="./favicon.ico" sizes="any">
@@ -25,41 +36,72 @@
   <link rel="manifest" href="./site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700&family=Orbitron:wght@600;700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="./phase5.css">
-
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Orbitron:wght@700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
-<!-- CV refreshed: 2026-12-16 -->
+  <link rel="stylesheet" href="./phase5.css">
+  <script src="./theme-init.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abdelrhman Elmsawy",
+    "url": "https://abdelrhman-elmsawy.github.io/",
+    "image": "https://abdelrhman-elmsawy.github.io/profile.png",
+    "jobTitle": "Vulnerability Analyst & Network Security Specialist",
+    "description": "Communications & Computer Engineering professional specializing in Networking, Network Security, Vulnerability Assessment, and Penetration Testing.",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Mansoura University"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/abdelrhman-elmsawy",
+      "https://github.com/abdelrhman-elmsawy",
+      "https://x.com/Abd_elrhman2003"
+    ]
+  }
+  </script>
+  <!-- CV refreshed: 2026-12-16 -->
 </head>
 
 <body>
-  <div class="progress" id="progress"></div>
+  <a class="skip-link" href="#home">Skip to main content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
 
-  <nav>
-    <div class="container nav-inner">
-      <a class="brand" href="#home"><img class="brand-mark" src="ae-logo.svg" alt="" aria-hidden="true"><span>// AE_SECURITY</span></a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#projects">Projects</a></li>
-        <li><a href="https://github.com/abdelrhman-elmsawy/abdelrhman-elmsawy.github.io/wiki" target="_blank" rel="noopener noreferrer">Documentation</a></li>
-        <li><a href="#services">Services</a></li><li><a href="#skills">Skills</a></li><li><a href="#training">Training</a></li><li><a href="#contact">Contact</a></li>
-      </ul>
-      <div class="nav-actions">
-        <a class="btn nav-cv" href="cv.pdf" download="Abdelrhman_Elmsawy_CV.pdf">↓ CV</a>
-        <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">☾</button>
-        <button class="icon-btn" id="paletteBtn" aria-label="Open command palette">⌘</button>
-        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  <header>
+    <nav aria-label="Primary navigation">
+      <div class="container nav-inner">
+        <a class="brand" href="#home"><img class="brand-mark" src="ae-logo.svg" width="27" height="27" alt="" aria-hidden="true"><span>// AE_SECURITY</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#expertise">Expertise</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="https://github.com/abdelrhman-elmsawy/abdelrhman-elmsawy.github.io/wiki" target="_blank" rel="noopener noreferrer">Documentation</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#training">Training</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="nav-mobile-cv"><a href="cv.pdf" download="Abdelrhman_Elmsawy_CV.pdf">↓ Download CV</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="btn nav-cv" href="cv.pdf" download="Abdelrhman_Elmsawy_CV.pdf">↓ CV</a>
+          <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch to light theme" aria-pressed="false">☾</button>
+          <button type="button" class="icon-btn" id="paletteBtn" aria-label="Open command palette" aria-haspopup="dialog">⌘</button>
+          <button type="button" class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+        </div>
       </div>
-    </div>
-  </nav>
+    </nav>
+  </header>
 
   <main id="home">
-    <section class="hero" style="border-bottom:1px solid var(--line)">
-      <div class="container" style="display:contents">
+    <section class="hero">
+      <div class="container hero-container">
 
         <div class="hero-portrait">
           <div class="profile-frame">
-            <img class="profile" src="profile.png" alt="Abdelrhman Elmsawy" onerror="this.onerror=null;this.src='ae-logo.png';this.classList.add('profile-brand')">
+            <picture>
+              <source srcset="profile.webp" type="image/webp">
+              <img class="profile" src="profile.png" width="176" height="210" fetchpriority="high" decoding="async" data-fallback="ae-logo.png" data-fallback-class="profile-brand" alt="Abdelrhman Elmsawy">
+            </picture>
           </div>
           <div class="portrait-status"><strong>● SECURITY FOCUSED / READY</strong></div>
         </div>
@@ -71,7 +113,7 @@
             <h1>Abdelrhman <span class="gradient">Elmsawy</span></h1>
           </div>
 
-          <div class="hero-lead">Communications & Computer Engineering | Networking & Cybersecurity</div>
+          <div class="hero-lead">Communications &amp; Computer Engineering | Networking &amp; Cybersecurity</div>
           <div class="hero-role">Vulnerability Analyst <span>|</span> Penetration Testing <span>|</span> Network Security</div>
 
           <p class="hero-copy">
@@ -92,9 +134,9 @@
           <div class="hero-contact" aria-label="Contact links">
             <a class="btn btn-cyan" href="mailto:abdelrhman.elmsawy@gmail.com"><svg class="contact-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2.5 5.5A2.5 2.5 0 0 1 5 3h14a2.5 2.5 0 0 1 2.5 2.5v13A2.5 2.5 0 0 1 19 21H5a2.5 2.5 0 0 1-2.5-2.5v-13ZM5.5 6 12 11l6.5-5H5.5Zm14 2.2-6.74 5.18a1.25 1.25 0 0 1-1.52 0L4.5 8.2v10.3c0 .28.22.5.5.5h14c.28 0 .5-.22.5-.5V8.2Z"/></svg> Email</a>
             <a class="btn" href="tel:+201277177026"><svg class="contact-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 2.8c.5-.2 1.1 0 1.4.5l2 3.8c.3.5.2 1.1-.2 1.5L8.2 10a15.2 15.2 0 0 0 5.8 5.8l1.4-1.6c.4-.4 1-.5 1.5-.2l3.8 2c.5.3.7.9.5 1.4l-1 3.1c-.2.6-.8 1-1.4 1C10.2 21.5 2.5 13.8 2.5 4.2c0-.6.4-1.2 1-1.4l3.1-1Z"/></svg> Call</a>
-            <a class="btn" href="https://wa.me/201277177026" target="_blank" rel="noopener"><svg class="contact-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-8.25 14.22L2.5 21.5l4.95-1.2A9.5 9.5 0 1 0 12 2.5Zm0 17a7.47 7.47 0 0 1-3.82-1.05l-.27-.16-2.94.71.72-2.86-.18-.28A7.5 7.5 0 1 1 12 19.5Zm4.15-5.52c-.23-.12-1.36-.67-1.57-.74-.21-.08-.36-.12-.51.12-.15.23-.59.74-.72.89-.13.16-.26.17-.49.06-1.33-.67-2.2-1.2-3.08-2.7-.23-.4.23-.37.66-1.22.08-.16.04-.3-.02-.42-.06-.12-.51-1.23-.7-1.68-.18-.43-.37-.37-.51-.38h-.44c-.15 0-.4.06-.61.3-.21.23-.8.78-.8 1.9s.82 2.2.93 2.35c.12.16 1.61 2.46 3.9 3.45 1.45.63 2.02.68 2.75.57.44-.07 1.36-.56 1.55-1.1.19-.54.19-1 .13-1.1-.05-.1-.2-.16-.42-.27Z"/></svg> WhatsApp</a>
-            <a class="btn" href="https://www.linkedin.com/in/abdelrhman-elmsawy" target="_blank" rel="noopener"><svg class="contact-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.2 3.2A2.2 2.2 0 1 1 5.2 7.6a2.2 2.2 0 0 1 0-4.4ZM3.4 8.7H7v11.8H3.4V8.7Zm5.8 0h3.45v1.61h.05c.48-.9 1.66-1.85 3.42-1.85 3.66 0 4.34 2.41 4.34 5.54v6.5h-3.6v-5.76c0-1.37-.03-3.13-1.91-3.13-1.91 0-2.2 1.49-2.2 3.03v5.86H9.2V8.7Z"/></svg> LinkedIn</a>
-            <a class="btn" href="https://github.com/abdelrhman-elmsawy" target="_blank" rel="noopener"><svg class="contact-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-3 18.51c.47.09.64-.2.64-.45v-1.74c-2.6.56-3.15-1.1-3.15-1.1-.43-1.1-1.04-1.4-1.04-1.4-.85-.58.07-.57.07-.57.94.07 1.44.97 1.44.97.84 1.43 2.2 1.02 2.74.78.08-.61.33-1.02.6-1.25-2.08-.24-4.27-1.04-4.27-4.64 0-1.03.37-1.86.97-2.52-.1-.24-.42-1.2.09-2.5 0 0 .79-.25 2.6.96A9.1 9.1 0 0 1 12 7.2a9.1 9.1 0 0 1 2.37.32c1.81-1.21 2.6-.96 2.6-.96.51 1.3.19 2.26.09 2.5.6.66.97 1.49.97 2.52 0 3.61-2.2 4.39-4.29 4.62.34.29.64.85.64 1.72v2.64c0 .25.17.54.65.45A9.5 9.5 0 0 0 12 2.5Z"/></svg> GitHub</a>
+            <a class="btn" href="https://wa.me/201277177026" target="_blank" rel="noopener noreferrer"><svg class="contact-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-8.25 14.22L2.5 21.5l4.95-1.2A9.5 9.5 0 1 0 12 2.5Zm0 17a7.47 7.47 0 0 1-3.82-1.05l-.27-.16-2.94.71.72-2.86-.18-.28A7.5 7.5 0 1 1 12 19.5Zm4.15-5.52c-.23-.12-1.36-.67-1.57-.74-.21-.08-.36-.12-.51.12-.15.23-.59.74-.72.89-.13.16-.26.17-.49.06-1.33-.67-2.2-1.2-3.08-2.7-.23-.4.23-.37.66-1.22.08-.16.04-.3-.02-.42-.06-.12-.51-1.23-.7-1.68-.18-.43-.37-.37-.51-.38h-.44c-.15 0-.4.06-.61.3-.21.23-.8.78-.8 1.9s.82 2.2.93 2.35c.12.16 1.61 2.46 3.9 3.45 1.45.63 2.02.68 2.75.57.44-.07 1.36-.56 1.55-1.1.19-.54.19-1 .13-1.1-.05-.1-.2-.16-.42-.27Z"/></svg> WhatsApp</a>
+            <a class="btn" href="https://www.linkedin.com/in/abdelrhman-elmsawy" target="_blank" rel="noopener noreferrer"><svg class="contact-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.2 3.2A2.2 2.2 0 1 1 5.2 7.6a2.2 2.2 0 0 1 0-4.4ZM3.4 8.7H7v11.8H3.4V8.7Zm5.8 0h3.45v1.61h.05c.48-.9 1.66-1.85 3.42-1.85 3.66 0 4.34 2.41 4.34 5.54v6.5h-3.6v-5.76c0-1.37-.03-3.13-1.91-3.13-1.91 0-2.2 1.49-2.2 3.03v5.86H9.2V8.7Z"/></svg> LinkedIn</a>
+            <a class="btn" href="https://github.com/abdelrhman-elmsawy" target="_blank" rel="noopener noreferrer"><svg class="contact-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-3 18.51c.47.09.64-.2.64-.45v-1.74c-2.6.56-3.15-1.1-3.15-1.1-.43-1.1-1.04-1.4-1.04-1.4-.85-.58.07-.57.07-.57.94.07 1.44.97 1.44.97.84 1.43 2.2 1.02 2.74.78.08-.61.33-1.02.6-1.25-2.08-.24-4.27-1.04-4.27-4.64 0-1.03.37-1.86.97-2.52-.1-.24-.42-1.2.09-2.5 0 0 .79-.25 2.6.96A9.1 9.1 0 0 1 12 7.2a9.1 9.1 0 0 1 2.37.32c1.81-1.21 2.6-.96 2.6-.96.51 1.3.19 2.26.09 2.5.6.66.97 1.49.97 2.52 0 3.61-2.2 4.39-4.29 4.62.34.29.64.85.64 1.72v2.64c0 .25.17.54.65.45A9.5 9.5 0 0 0 12 2.5Z"/></svg> GitHub</a>
           </div>
 
           <div class="hero-focus mono">
@@ -107,7 +149,7 @@
           </div>
 
           <div class="hero-metrics">
-            <div class="hero-metric"><b>NETWORK</b><span>Infrastructure & Security</span></div>
+            <div class="hero-metric"><b>NETWORK</b><span>Infrastructure &amp; Security</span></div>
             <div class="hero-metric"><b>SECURITY</b><span>Vulnerability Assessment</span></div>
             <div class="hero-metric"><b>97%</b><span>Highest Training Evaluation</span></div>
           </div>
@@ -122,7 +164,7 @@
               <span class="t-dot r"></span><span class="t-dot y"></span><span class="t-dot g"></span>
               <span class="terminal-title">abdelrhman@portfolio:~</span>
             </div>
-            <div class="terminal-body" id="terminalOutput"></div>
+            <div class="terminal-body" id="terminalOutput" aria-label="Security profile console log"></div>
           </div>
         </div>
 
@@ -131,14 +173,14 @@
 
     <section class="trusted-strip reveal" aria-label="Education and training organizations">
       <div class="container">
-        <div class="eyebrow">// trusted training & education</div>
+        <div class="eyebrow">// trusted training &amp; education</div>
         <div class="trusted-grid">
-          <div class="trusted-item"><div class="org-logo"><img src="mansoura-university.jpg" alt="Mansoura University logo"></div><strong>Mansoura University</strong><span>Faculty of Engineering</span></div>
-          <div class="trusted-item"><div class="org-logo"><img src="nti-logo.png" alt="National Telecommunication Institute logo"></div><strong>NTI</strong><span>National Telecommunication Institute</span></div>
-          <div class="trusted-item"><div class="org-logo"><img src="itida-logo.webp" alt="ITIDA logo"></div><strong>ITIDA</strong><span>IT Industry Development Agency</span></div>
-          <div class="trusted-item"><div class="org-logo"><img src="mcit-logo.png" alt="MCIT logo"></div><strong>MCIT</strong><span>Ministry of Communications & IT</span></div>
-          <div class="trusted-item"><div class="org-logo"><img src="depi-logo.png" alt="DEPI logo"></div><strong>DEPI</strong><span>Digital Egypt Pioneers Initiative</span></div>
-           <div class="trusted-item"><div class="org-logo rednexus-box"><img class="rednexus-logo" src="rednexus_logo-DPpxEu17.webp" alt="Red Nexus Academy logo"></div><strong>Red Nexus Academy</strong><span>Cybersecurity Training</span></div>
+          <div class="trusted-item"><div class="org-logo"><img src="mansoura-university.jpg" width="400" height="486" loading="lazy" decoding="async" alt="Mansoura University logo"></div><strong>Mansoura University</strong><span>Faculty of Engineering</span></div>
+          <div class="trusted-item"><div class="org-logo"><img src="nti-logo.png" width="960" height="464" loading="lazy" decoding="async" alt="National Telecommunication Institute logo"></div><strong>NTI</strong><span>National Telecommunication Institute</span></div>
+          <div class="trusted-item"><div class="org-logo"><img src="itida-logo.webp" width="474" height="285" loading="lazy" decoding="async" alt="ITIDA logo"></div><strong>ITIDA</strong><span>IT Industry Development Agency</span></div>
+          <div class="trusted-item"><div class="org-logo"><img src="mcit-logo.png" width="165" height="80" loading="lazy" decoding="async" alt="MCIT logo"></div><strong>MCIT</strong><span>Ministry of Communications &amp; IT</span></div>
+          <div class="trusted-item"><div class="org-logo"><img src="depi-logo.png" width="744" height="684" loading="lazy" decoding="async" alt="DEPI logo"></div><strong>DEPI</strong><span>Digital Egypt Pioneers Initiative</span></div>
+          <div class="trusted-item"><div class="org-logo rednexus-box"><img class="rednexus-logo" src="rednexus_logo-DPpxEu17.webp" width="1641" height="784" loading="lazy" decoding="async" alt="Red Nexus Academy logo"></div><strong>Red Nexus Academy</strong><span>Cybersecurity Training</span></div>
         </div>
       </div>
     </section>
@@ -147,10 +189,10 @@
       <div class="container">
         <div class="eyebrow">// profile</div>
         <h2 class="section-title">Building a <span>Security-First</span> Skillset</h2>
-        <div class="stats" style="margin-bottom:34px">
-          <div class="stat"><div class="stat-number" data-count="3" data-suffix="+">0</div><div class="stat-label">Technical Projects</div></div>
-          <div class="stat"><div class="stat-number" data-count="6" data-suffix="+">0</div><div class="stat-label">Core Security Tools</div></div>
-          <div class="stat"><div class="stat-number" data-count="97" data-suffix="%">0%</div><div class="stat-label">Highest Training Evaluation</div></div>
+        <div class="stats">
+          <div class="stat"><div class="stat-number" data-count="3" data-suffix="+">3+</div><div class="stat-label">Technical Projects</div></div>
+          <div class="stat"><div class="stat-number" data-count="6" data-suffix="+">6+</div><div class="stat-label">Core Security Tools</div></div>
+          <div class="stat"><div class="stat-number" data-count="97" data-suffix="%">97%</div><div class="stat-label">Highest Training Evaluation</div></div>
           <div class="stat"><div class="stat-number">3+</div><div class="stat-label">Technical Focus Areas</div></div>
         </div>
 
@@ -164,30 +206,30 @@
             <div class="card">
               <h3>Education</h3>
               <div class="meta">MANSOURA UNIVERSITY · FACULTY OF ENGINEERING</div>
-              <p>B.Sc. in Communications & Computer Engineering · Mansoura University</p>
+              <p>B.Sc. in Communications &amp; Computer Engineering · Mansoura University</p>
             </div>
           </div>
           <div class="timeline">
             <div class="timeline-item">
               <div class="meta mono">JUL 2026 — DEC 2026 · COMPLETED</div>
-              <h3>DEPI — Infrastructure & Security Track</h3>
-              <p style="color:var(--muted);font-size:14px">Completed the Vulnerability Analyst & Penetration Tester track, covering networking fundamentals, network/web/Android penetration testing and prompt engineering.</p>
+              <h3>DEPI — Infrastructure &amp; Security Track</h3>
+              <p>Completed the Vulnerability Analyst &amp; Penetration Tester track, covering networking fundamentals, network/web/Android penetration testing and prompt engineering.</p>
               <span class="score">TRAINING COMPLETED · CERTIFICATE PENDING ISSUANCE</span>
             </div>
             <div class="timeline-item in-progress">
               <div class="meta mono">IN PROGRESS · 101.5 HOURS</div>
-              <h3>Red Teaming, Ethical Hacking, Bug Hunting & Penetration Test</h3>
-              <p style="color:var(--muted);font-size:14px">Udemy · Information security fundamentals, Linux, network/web penetration testing, Active Directory attacks, social engineering, buffer overflow exploitation, Metasploit and Burp Suite labs.</p>
+              <h3>Red Teaming, Ethical Hacking, Bug Hunting &amp; Penetration Test</h3>
+              <p>Udemy · Information security fundamentals, Linux, network/web penetration testing, Active Directory attacks, social engineering, buffer overflow exploitation, Metasploit and Burp Suite labs.</p>
             </div>
             <div class="timeline-item">
               <div class="meta mono">JAN 2026 — FEB 2026 · 72 HOURS</div>
               <h3>Multivendor Firewall Solutions</h3>
-              <p style="color:var(--muted);font-size:14px">NTI / Digital Egypt Youth Program · Final evaluation: 92%.</p>
+              <p>NTI / Digital Egypt Youth Program · Final evaluation: 92%.</p>
             </div>
             <div class="timeline-item">
               <div class="meta mono">AUG 2025 — SEP 2025 · 120 HOURS</div>
               <h3>Network Infrastructure Training</h3>
-              <p style="color:var(--muted);font-size:14px">NTI & ITIDA · Final evaluation: 97%.</p>
+              <p>NTI &amp; ITIDA · Final evaluation: 97%.</p>
             </div>
           </div>
         </div>
@@ -196,7 +238,7 @@
 
     <section class="reveal focus-section" id="expertise">
       <div class="container">
-        <div class="eyebrow">// 00 / security focus</div>
+        <div class="eyebrow">// 01 / security focus</div>
         <h2 class="section-title">Security <span>Focus</span></h2>
         <div class="focus-grid">
           <article class="focus-card"><div class="focus-icon">01</div><div><h3>Network Infrastructure</h3><p>Designing and configuring structured network environments with routing, switching, addressing, segmentation and connectivity validation.</p><div class="focus-tags"><span>Routing</span><span>Switching</span><span>OSPF</span><span>DHCP</span></div></div></article>
@@ -209,70 +251,72 @@
 
     <section class="reveal" id="projects" tabindex="-1">
       <div class="container">
-        <div class="eyebrow">// 01 / hands-on work</div>
+        <div class="eyebrow">// 02 / hands-on work</div>
         <h2 class="section-title">Selected <span>Projects</span></h2>
         <div class="toolbar">
-          <div class="filters">
-            <button class="filter active" data-filter="all">ALL</button>
-            <button class="filter" data-filter="network">NETWORK</button>
-            <button class="filter" data-filter="security">SECURITY</button>
-            <button class="filter" data-filter="pentest">PENTEST</button>
-            <button class="filter" data-filter="software">SOFTWARE</button>
+          <div class="filters" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter active" data-filter="all" aria-pressed="true">ALL</button>
+            <button type="button" class="filter" data-filter="network" aria-pressed="false">NETWORK</button>
+            <button type="button" class="filter" data-filter="security" aria-pressed="false">SECURITY</button>
+            <button type="button" class="filter" data-filter="pentest" aria-pressed="false">PENTEST</button>
+            <button type="button" class="filter" data-filter="software" aria-pressed="false">SOFTWARE</button>
           </div>
           <input class="search" id="projectSearch" type="search" placeholder="Search projects or tools…" aria-label="Search projects">
         </div>
+        <div id="projectsStatus" class="sr-only" role="status" aria-live="polite"></div>
 
         <div class="projects" id="projectGrid">
-          <article class="project" tabindex="0" role="link" aria-label="Open HashCrypt project" data-category="security pentest" data-search="hashcrypt hash identification password auditing python rust astro dashboard dictionary brute force hashlist cryptography cybersecurity">
+          <article class="project" data-project-live="https://abdelrhman-elmsawy.github.io/HashCrypt/" data-category="security pentest" data-search="hashcrypt hash identification password auditing python rust astro flask sqlite dashboard dictionary brute force hashlist cryptography cybersecurity">
             <div class="project-media hashcrypt-media">
               <div class="media-code"><b>HASHCRYPT / SECURITY TOOLKIT</b>HASH IDENTIFICATION / PASSWORD AUDITING<br>PYTHON · ASTRO · EXPERIMENTAL RUST</div>
             </div>
             <span class="tag">Cybersecurity Toolkit</span>
-            <h3>HashCrypt — Hash Identification & Password-Auditing Toolkit</h3>
+            <h3>HashCrypt — Hash Identification &amp; Password-Auditing Toolkit</h3>
             <p>Developed a practical toolkit for identifying hash formats and performing bounded dictionary and brute-force candidate searches in authorized lab environments. Includes a CLI, Astro dashboard, mixed-algorithm hashlist workflows, SQLite audit history and an experimental Rust backend. HashCrypt verifies candidate values; it does not decrypt hashes.</p>
             <div class="mini-grid chips"><span class="chip">Python</span><span class="chip">Rust</span><span class="chip">Astro</span><span class="chip">Flask</span><span class="chip">SQLite</span></div>
             <div class="project-actions">
-              <button class="details" data-project="hashcrypt">VIEW CASE STUDY →</button>
-              <a class="repo-link" href="https://github.com/abdelrhman-elmsawy/HashCrypt" target="_blank" rel="noopener">GITHUB ↗</a>
-              <a class="repo-link" href="https://abdelrhman-elmsawy.github.io/HashCrypt/" target="_blank" rel="noopener">LIVE SITE ↗</a>
+              <button type="button" class="details" data-project="hashcrypt">VIEW CASE STUDY →</button>
+              <a class="repo-link" href="https://github.com/abdelrhman-elmsawy/HashCrypt" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+              <a class="repo-link" href="https://abdelrhman-elmsawy.github.io/HashCrypt/" target="_blank" rel="noopener noreferrer">LIVE SITE ↗</a>
             </div>
             <div class="project-meta"><span>STACK</span><b>PYTHON · ASTRO · RUST · SQLITE</b></div>
-            <div class="project-footer"><span class="mono" style="font-size:10px;color:var(--muted)">OPEN SOURCE PROJECT</span><span class="mono" style="font-size:9px;color:var(--cyan)">AUTHORIZED SECURITY LABS</span></div>
+            <div class="project-footer"><span class="project-footer-muted">OPEN SOURCE PROJECT</span><span class="project-footer-accent">AUTHORIZED SECURITY LABS</span></div>
           </article>
 
-          <article class="project" tabindex="0" role="link" data-project-live="https://abdelrhman-elmsawy.github.io/Numera/" aria-label="Open Numera numerical analysis project" data-category="software" data-search="numera numerical analysis numerical computing ode pde euler heun runge kutta rk2 rk4 taylor finite difference gauss seidel react javascript vite mathjs playwright">
+          <article class="project" data-project-live="https://abdelrhman-elmsawy.github.io/Numera/" data-category="software" data-search="numera numerical analysis numerical computing ode pde euler heun runge kutta rk2 rk4 taylor finite difference gauss seidel react javascript vite mathjs playwright">
             <div class="project-media numera-media">
               <div class="media-code"><b>NUMERA / NUMERICAL COMPUTING</b>ODE INITIAL-VALUE SOLVERS / ELLIPTIC PDEs<br>REACT · VITE · MATH.JS</div>
             </div>
             <span class="tag">Software Engineering / Numerical Computing</span>
-            <h3>Numera — Numerical Analysis & Computing Workspace</h3>
+            <h3>Numera — Numerical Analysis &amp; Computing Workspace</h3>
             <p>Built a browser-based numerical computing workspace for scalar ODE initial-value problems and rectangular elliptic Poisson/Laplace PDEs. Includes Euler, Heun, RK2, RK4, Taylor methods, five-point finite differences and Gauss–Seidel iteration with residual monitoring.</p>
             <div class="mini-grid chips"><span class="chip">React</span><span class="chip">JavaScript</span><span class="chip">Vite</span><span class="chip">Math.js</span><span class="chip">Playwright</span></div>
             <div class="project-actions">
-              <button class="details" data-project="numera">VIEW CASE STUDY →</button>
-              <a class="repo-link" href="https://github.com/abdelrhman-elmsawy/Numera" target="_blank" rel="noopener">GITHUB ↗</a>
-              <a class="repo-link" href="https://abdelrhman-elmsawy.github.io/Numera/" target="_blank" rel="noopener">LIVE SITE ↗</a>
+              <button type="button" class="details" data-project="numera">VIEW CASE STUDY →</button>
+              <a class="repo-link" href="https://github.com/abdelrhman-elmsawy/Numera" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+              <a class="repo-link" href="https://abdelrhman-elmsawy.github.io/Numera/" target="_blank" rel="noopener noreferrer">LIVE SITE ↗</a>
             </div>
             <div class="project-meta"><span>STACK</span><b>REACT · JAVASCRIPT · VITE · MATH.JS</b></div>
-            <div class="project-footer"><span class="mono" style="font-size:10px;color:var(--muted)">OPEN SOURCE PROJECT</span><span class="mono" style="font-size:9px;color:var(--cyan)">MIT LICENSE</span></div>
+            <div class="project-footer"><span class="project-footer-muted">OPEN SOURCE PROJECT</span><span class="project-footer-accent">MIT LICENSE</span></div>
           </article>
 
-          <article class="project" data-project-file="project-2.pdf" tabindex="0" role="link" aria-label="Open Network Infrastructure and ACL Configuration project" data-category="network security" data-search="network security implementation firewall access control threats mitigation documentation">
+          <article class="project" data-project-file="project-2.pdf" data-category="network security" data-search="network security implementation cisco packet tracer firewall acl nat dhcp access control threats mitigation documentation">
             <div class="project-media">
               <div class="media-code"><b>NETWORK SECURITY</b>FIREWALL / ACL / THREAT MITIGATION<br>CONTROLLED LAB · CASE STUDY</div>
             </div>
             <span class="tag">Network Security</span>
-            <h3>Network Infrastructure & ACL Configuration</h3>
+            <h3>Network Infrastructure &amp; ACL Configuration</h3>
             <p>Designed and configured a Cisco Packet Tracer network using routing, DHCP, NAT and ACL policies, with connectivity and access-control validation.</p>
             <div class="mini-grid chips"><span class="chip">Firewall</span><span class="chip">ACL</span><span class="chip">Threat Mitigation</span></div>
             <div class="project-actions">
-              <button class="details" data-project="security">VIEW CASE STUDY →</button><a class="repo-link" href="project-2.pdf" target="_blank" rel="noopener">OPEN REPORT ↗</a>
+              <button type="button" class="details" data-project="security">VIEW CASE STUDY →</button>
+              <a class="repo-link" href="project-2.pdf" target="_blank" rel="noopener noreferrer">OPEN REPORT ↗</a>
             </div>
             <div class="project-meta"><span>STACK</span><b>CISCO · ACL · NAT · DHCP</b></div>
-            <div class="project-footer"><span class="mono" style="font-size:10px;color:var(--muted)">JAN–FEB 2026</span><span class="mono" style="font-size:9px;color:var(--cyan)">LAB / SIMULATION</span></div>
+            <div class="project-footer"><span class="project-footer-muted">JAN–FEB 2026</span><span class="project-footer-accent">LAB / SIMULATION</span></div>
           </article>
 
-          <article class="project" data-project-file="project-1.pdf" tabindex="0" role="link" aria-label="Open Network Infrastructure Training project" data-category="network" data-search="network infrastructure cisco packet tracer vlan subnetting dhcp ospf nat pat ssh telnet acl port security dhcp snooping">
+          <article class="project" data-project-file="project-1.pdf" data-category="network" data-search="network infrastructure cisco packet tracer vlan subnetting dhcp ospf nat pat ssh telnet acl port security dhcp snooping">
             <div class="project-media">
               <div class="media-code"><b>ENTERPRISE NETWORK</b>VLAN / OSPF / NAT / ACL<br>PACKET TRACER · CASE STUDY</div>
             </div>
@@ -281,62 +325,65 @@
             <p>Designed an enterprise-style topology in Cisco Packet Tracer with segmentation, routing, addressing, secure management and connectivity validation.</p>
             <div class="mini-grid chips"><span class="chip">VLAN</span><span class="chip">OSPF</span><span class="chip">NAT/PAT</span><span class="chip">ACL</span></div>
             <div class="project-actions">
-              <button class="details" data-project="network">VIEW CASE STUDY →</button><a class="repo-link" href="project-1.pdf" target="_blank" rel="noopener">OPEN REPORT ↗</a>
+              <button type="button" class="details" data-project="network">VIEW CASE STUDY →</button>
+              <a class="repo-link" href="project-1.pdf" target="_blank" rel="noopener noreferrer">OPEN REPORT ↗</a>
             </div>
             <div class="project-meta"><span>STACK</span><b>VLAN · OSPF · NAT/PAT · SSH</b></div>
-            <div class="project-footer"><span class="mono" style="font-size:10px;color:var(--muted)">AUG–SEP 2025</span><span class="mono" style="font-size:9px;color:var(--cyan)">PACKET TRACER</span></div>
+            <div class="project-footer"><span class="project-footer-muted">AUG–SEP 2025</span><span class="project-footer-accent">PACKET TRACER</span></div>
           </article>
 
           <!-- SECURITY RESEARCH SCOUT -->
-<article class="project" data-category="security" data-search="security research cybersecurity research AI workflow source grounded research scout vulnerability assessment security analysis">
-
-<div class="project-media">
-<div class="media-code"><b>SECURITY RESEARCH</b>SOURCE / RELEVANCE / UNCERTAINTY<br>AI-ASSISTED WORKFLOW · CASE STUDY</div>
-</div>
-
-<span class="tag">Security Research</span>
-<h3>Security Research Scout</h3>
-<p>Designed a repeatable cybersecurity research workflow that turns recent relevant research into a short, source-grounded brief with explicit uncertainty and safe authorized next steps.</p>
-
-<div class="mini-grid chips"><span class="chip">Research</span><span class="chip">Source Checking</span><span class="chip">AI Workflow</span><span class="chip">Security</span></div>
-
-<div class="project-actions">
-<a class="details" href="security-research-scout.html">VIEW CASE STUDY →</a>
-</div>
-<div class="project-footer"><span class="mono" style="font-size:10px;color:var(--muted)">SEP 2026</span><span class="mono" style="font-size:9px;color:var(--cyan)">RESEARCH WORKFLOW</span></div>
-
-</article>
-<article class="project" data-category="security pentest" data-search="network security penetration testing lab reconnaissance enumeration vulnerability assessment nmap wireshark burp suite metasploit kali">
+          <article class="project" data-category="security" data-search="security research cybersecurity research AI workflow source grounded research scout vulnerability assessment security analysis">
             <div class="project-media">
-              <div class="media-code"><b>PENTESTING LAB</b>RECON / ENUM / VA / TESTING<br>SCREENSHOT SLOT · ADD LAB IMAGE</div>
+              <div class="media-code"><b>SECURITY RESEARCH</b>SOURCE / RELEVANCE / UNCERTAINTY<br>AI-ASSISTED WORKFLOW · CASE STUDY</div>
+            </div>
+            <span class="tag">Security Research</span>
+            <h3>Security Research Scout</h3>
+            <p>Designed a repeatable cybersecurity research workflow that turns recent relevant research into a short, source-grounded brief with explicit uncertainty and safe authorized next steps.</p>
+            <div class="mini-grid chips"><span class="chip">Research</span><span class="chip">Source Checking</span><span class="chip">AI Workflow</span><span class="chip">Security</span></div>
+            <div class="project-actions">
+              <a class="details" href="security-research-scout.html">VIEW CASE STUDY →</a>
+            </div>
+            <div class="project-footer"><span class="project-footer-muted">SEP 2026</span><span class="project-footer-accent">RESEARCH WORKFLOW</span></div>
+          </article>
+
+          <article class="project" data-category="security pentest" data-search="network security penetration testing lab reconnaissance enumeration vulnerability assessment nmap wireshark burp suite metasploit kali">
+            <div class="project-media">
+              <div class="media-code"><b>PENTESTING LAB</b>RECON / ENUM / VA / TESTING<br>CONTROLLED LAB · CASE STUDY</div>
             </div>
             <span class="tag">Security Lab</span>
-            <h3>Network Security & Pentesting Lab</h3>
+            <h3>Network Security &amp; Pentesting Lab</h3>
             <p>Built a controlled lab for reconnaissance, enumeration, vulnerability assessment and basic exploitation workflows, then documented findings and remediation recommendations.</p>
             <div class="mini-grid chips"><span class="chip">Nmap</span><span class="chip">Wireshark</span><span class="chip">Burp Suite</span><span class="chip">Metasploit</span></div>
             <div class="project-actions">
-              <button class="details" data-project="pentest">VIEW DETAILS →</button>
+              <button type="button" class="details" data-project="pentest">VIEW DETAILS →</button>
             </div>
             <div class="project-meta"><span>STACK</span><b>NMAP · WIRESHARK · BURP · KALI</b></div>
-            <div class="project-footer"><span class="mono" style="font-size:10px;color:var(--muted)">LAB WORK</span><span class="mono" style="font-size:9px;color:var(--cyan)">CONTROLLED LAB</span></div>
+            <div class="project-footer"><span class="project-footer-muted">LAB WORK</span><span class="project-footer-accent">CONTROLLED LAB</span></div>
           </article>
+        </div>
+
+        <div class="projects-empty hidden" id="projectsEmpty" role="status" aria-live="polite">
+          <h3>No matching projects</h3>
+          <p>Try a different keyword or reset the active category filter to view all projects.</p>
+          <button type="button" class="btn" id="resetProjectsBtn">Reset Filters</button>
         </div>
       </div>
     </section>
 
     <section class="reveal roadmap-section" id="roadmap">
       <div class="container">
-        <div class="eyebrow">// 01 / professional roadmap</div>
+        <div class="eyebrow">// 03 / professional roadmap</div>
         <h2 class="section-title">Security <span>Roadmap</span></h2>
         <div class="roadmap">
           <div class="road-step done"><div class="road-index">01</div><div><strong>NETWORKING</strong><span>Infrastructure · Routing · Switching</span></div></div>
-          <div class="road-line"></div>
+          <div class="road-line" aria-hidden="true"></div>
           <div class="road-step done"><div class="road-index">02</div><div><strong>NETWORK SECURITY</strong><span>ACL · Firewall · Secure Access</span></div></div>
-          <div class="road-line"></div>
+          <div class="road-line" aria-hidden="true"></div>
           <div class="road-step active"><div class="road-index">03</div><div><strong>VULNERABILITY ASSESSMENT</strong><span>Recon · Enumeration · Security Analysis</span></div></div>
-          <div class="road-line"></div>
+          <div class="road-line" aria-hidden="true"></div>
           <div class="road-step active"><div class="road-index">04</div><div><strong>PENETRATION TESTING</strong><span>Controlled Labs · Testing Methodology</span></div></div>
-          <div class="road-line"></div>
+          <div class="road-line" aria-hidden="true"></div>
           <div class="road-step future"><div class="road-index">05</div><div><strong>SECURITY ENGINEERING</strong><span>Secure Infrastructure · Defense · Hardening</span></div></div>
         </div>
       </div>
@@ -346,23 +393,26 @@
       <div class="container">
         <div class="lab-panel">
           <div>
-            <div class="eyebrow">// security lab</div>
+            <div class="eyebrow">// 04 / security lab</div>
             <h2 class="section-title">Controlled <span>Security Lab</span></h2>
             <p class="lab-intro">A practical environment for developing security assessment skills through controlled reconnaissance, enumeration, traffic analysis, vulnerability assessment and testing workflows.</p>
-            <div class="lab-status"><span class="dot"></span> LAB STATUS: ACTIVE · CONTROLLED ENVIRONMENT</div>
+            <div class="lab-status"><span class="dot" aria-hidden="true"></span> LAB STATUS: ACTIVE · CONTROLLED ENVIRONMENT</div>
           </div>
           <div>
             <div class="lab-console">
               <div><span class="log-ok">[01]</span> Reconnaissance <b>READY</b></div>
-            <div><span class="log-ok">[02]</span> Enumeration <b>READY</b></div>
-            <div><span class="log-info">[03]</span> Vulnerability Assessment <b>ACTIVE</b></div>
-            <div><span class="log-info">[04]</span> Security Testing <b>ACTIVE</b></div>
-              <div><span class="log-warn">[05]</span> Reporting & Remediation <b>READY</b></div>
+              <div><span class="log-ok">[02]</span> Enumeration <b>READY</b></div>
+              <div><span class="log-info">[03]</span> Vulnerability Assessment <b>ACTIVE</b></div>
+              <div><span class="log-info">[04]</span> Security Testing <b>ACTIVE</b></div>
+              <div><span class="log-warn">[05]</span> Reporting &amp; Remediation <b>READY</b></div>
             </div>
-            <div class="lab-command" aria-label="Security lab command shortcuts">
-              <button data-lab-cmd="recon">$ recon</button><button data-lab-cmd="enum">$ enum</button><button data-lab-cmd="scan">$ vuln-scan</button><button data-lab-cmd="report">$ report</button>
+            <div class="lab-command" role="group" aria-label="Security lab command shortcuts">
+              <button type="button" data-lab-cmd="recon">$ recon</button>
+              <button type="button" data-lab-cmd="enum">$ enum</button>
+              <button type="button" data-lab-cmd="scan">$ vuln-scan</button>
+              <button type="button" data-lab-cmd="report">$ report</button>
             </div>
-            <div class="lab-output" id="labOutput">$ lab --status
+            <div class="lab-output" id="labOutput" role="status" aria-live="polite">$ lab --status
 Controlled environment ready. Choose a workflow command.</div>
           </div>
         </div>
@@ -371,7 +421,7 @@ Controlled environment ready. Choose a workflow command.</div>
 
     <section class="reveal" id="services">
       <div class="container">
-        <div class="eyebrow">// 02 / technical services</div>
+        <div class="eyebrow">// 05 / technical services</div>
         <h2 class="section-title">Technical <span>Services</span></h2>
         <div class="services-grid">
           <article class="service">
@@ -404,13 +454,13 @@ Controlled environment ready. Choose a workflow command.</div>
 
     <section class="reveal" id="skills">
       <div class="container">
-        <div class="eyebrow">// 02 / capabilities</div>
-        <h2 class="section-title">Skills & <span>Technologies</span></h2>
+        <div class="eyebrow">// 06 / capabilities</div>
+        <h2 class="section-title">Skills &amp; <span>Technologies</span></h2>
         <div class="skills">
           <div class="skill-group">
             <h3>Networking</h3>
             <div class="skill-list">
-              <div class="skill">TCP/IP</div><div class="skill">Routing & Switching</div><div class="skill">OSPF</div>
+              <div class="skill">TCP/IP</div><div class="skill">Routing &amp; Switching</div><div class="skill">OSPF</div>
               <div class="skill">VLANs</div><div class="skill">Subnetting</div><div class="skill">DHCP</div><div class="skill">NAT/PAT</div><div class="skill">Network Infrastructure</div>
             </div>
           </div>
@@ -429,7 +479,7 @@ Controlled environment ready. Choose a workflow command.</div>
             </div>
           </div>
           <div class="skill-group">
-            <h3>Tools & Systems</h3>
+            <h3>Tools &amp; Systems</h3>
             <div class="skill-list">
               <div class="skill">Wireshark</div><div class="skill">Nmap</div><div class="skill">Burp Suite</div><div class="skill">Metasploit</div>
               <div class="skill">Kali Linux</div><div class="skill">Cisco Packet Tracer</div><div class="skill">Linux</div><div class="skill">Windows</div>
@@ -449,17 +499,17 @@ Controlled environment ready. Choose a workflow command.</div>
 
     <section class="reveal" id="training">
       <div class="container">
-        <div class="eyebrow">// 03 / training</div>
-        <h2 class="section-title">Training & <span>Certifications</span></h2>
+        <div class="eyebrow">// 07 / training</div>
+        <h2 class="section-title">Training &amp; <span>Certifications</span></h2>
         <div class="training-grid">
           <article class="training certificate-card completed">
-            <div class="training-top"><h3>DEPI Round 5 — Infrastructure & Security</h3><span class="period">JUL–DEC 2026</span></div>
-            <div class="issuer">MINISTRY OF COMMUNICATIONS & IT · COMPLETED</div>
-            <p>Completed the Vulnerability Analyst & Penetration Tester track, covering networking fundamentals, network penetration testing, web application penetration testing, Android penetration testing and prompt engineering.</p>
+            <div class="training-top"><h3>DEPI Round 5 — Infrastructure &amp; Security</h3><span class="period">JUL–DEC 2026</span></div>
+            <div class="issuer">MINISTRY OF COMMUNICATIONS &amp; IT · COMPLETED</div>
+            <p>Completed the Vulnerability Analyst &amp; Penetration Tester track, covering networking fundamentals, network penetration testing, web application penetration testing, Android penetration testing and prompt engineering.</p>
             <span class="score">TRAINING COMPLETED · CERTIFICATE PENDING ISSUANCE</span>
           </article>
           <article class="training in-progress">
-            <div class="training-top"><h3>Red Teaming, Ethical Hacking, Bug Hunting & Penetration Test</h3><span class="period">IN PROGRESS</span></div>
+            <div class="training-top"><h3>Red Teaming, Ethical Hacking, Bug Hunting &amp; Penetration Test</h3><span class="period">IN PROGRESS</span></div>
             <div class="issuer">UDEMY · 101.5 HOURS</div>
             <p>Information security fundamentals, Linux, network/web penetration testing, Active Directory attacks, social engineering and buffer overflow exploitation. Hands-on labs with Metasploit and Burp Suite.</p>
             <span class="score">101.5 HOURS</span>
@@ -468,13 +518,13 @@ Controlled environment ready. Choose a workflow command.</div>
             <div class="training-top"><h3>Multivendor Firewall Solutions</h3><span class="period">JAN–FEB 2026</span></div>
             <div class="issuer">NTI · DIGITAL EGYPT YOUTH PROGRAM</div>
             <p>Firewall deployment, security policies, traffic filtering, access control and network protection concepts.</p>
-            <div class="cert-row"><span class="score">FINAL EVALUATION · 92%</span><a class="btn cert-btn" href="certificates/multivendor-firewall.pdf" target="_blank" rel="noopener">VIEW CERTIFICATE ↗</a></div>
+            <div class="cert-row"><span class="score">FINAL EVALUATION · 92%</span><a class="btn cert-btn" href="certificates/multivendor-firewall.pdf" target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a></div>
           </article>
           <article class="training certificate-card completed">
             <div class="training-top"><h3>Network Infrastructure Training</h3><span class="period">AUG–SEP 2025</span></div>
-            <div class="issuer">NTI & ITIDA · 120 HOURS</div>
-            <p>Networking fundamentals, routing & switching, network infrastructure and IT operations.</p>
-            <div class="cert-row"><span class="score">FINAL EVALUATION · 97%</span><a class="btn cert-btn" href="certificates/network-infrastructure.pdf" target="_blank" rel="noopener">VIEW CERTIFICATE ↗</a></div>
+            <div class="issuer">NTI &amp; ITIDA · 120 HOURS</div>
+            <p>Networking fundamentals, routing &amp; switching, network infrastructure and IT operations.</p>
+            <div class="cert-row"><span class="score">FINAL EVALUATION · 97%</span><a class="btn cert-btn" href="certificates/network-infrastructure.pdf" target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a></div>
           </article>
         </div>
       </div>
@@ -482,36 +532,36 @@ Controlled environment ready. Choose a workflow command.</div>
 
     <section class="reveal" id="metrics">
       <div class="container">
-        <div class="eyebrow">// performance snapshot</div>
+        <div class="eyebrow">// 08 / performance snapshot</div>
         <h2 class="section-title">Professional <span>Metrics</span></h2>
         <div class="metric-grid">
-          <div class="metric-card"><span class="metric-value">97%</span><span class="metric-label">Highest Training Evaluation</span><div class="metric-bar"><i style="width:97%"></i></div></div>
-          <div class="metric-card"><span class="metric-value">92%</span><span class="metric-label">Firewall Training Evaluation</span><div class="metric-bar"><i style="width:92%"></i></div></div>
-          <div class="metric-card"><span class="metric-value">02</span><span class="metric-label">Documented Network Projects</span><div class="metric-bar"><i style="width:72%"></i></div></div>
-          <div class="metric-card"><span class="metric-value">05+</span><span class="metric-label">Core Security Domains</span><div class="metric-bar"><i style="width:82%"></i></div></div>
+          <div class="metric-card"><span class="metric-value">97%</span><span class="metric-label">Highest Training Evaluation</span><div class="metric-bar" aria-hidden="true"><i class="w-97"></i></div></div>
+          <div class="metric-card"><span class="metric-value">92%</span><span class="metric-label">Firewall Training Evaluation</span><div class="metric-bar" aria-hidden="true"><i class="w-92"></i></div></div>
+          <div class="metric-card"><span class="metric-value">02</span><span class="metric-label">Documented Network Projects</span><div class="metric-bar" aria-hidden="true"><i class="w-72"></i></div></div>
+          <div class="metric-card"><span class="metric-value">05+</span><span class="metric-label">Core Security Domains</span><div class="metric-bar" aria-hidden="true"><i class="w-82"></i></div></div>
         </div>
       </div>
     </section>
 
     <section class="reveal" id="contact">
       <div class="container">
-        <div class="eyebrow">// 04 / connect</div>
+        <div class="eyebrow">// 09 / connect</div>
         <h2 class="section-title">Let's <span>Connect</span></h2>
         <div class="contact">
           <div class="contact-card">
-            <p style="color:var(--muted);font-size:14px">For networking projects, technical collaboration or cybersecurity discussions:</p>
+            <p class="contact-intro">For networking projects, technical collaboration or cybersecurity discussions:</p>
             <div class="contact-list">
               <a class="contact-item" href="mailto:abdelrhman.elmsawy@gmail.com"><span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-13ZM5 6l7 5.4L19 6v-.5a.5.5 0 0 0-.5-.5h-13a.5.5 0 0 0-.5.5V6Zm14 2.5-6.39 4.92a1 1 0 0 1-1.22 0L5 8.5v10c0 .28.22.5.5.5h13a.5.5 0 0 0 .5-.5v-10Z"/></svg></span>abdelrhman.elmsawy@gmail.com</a>
               <a class="contact-item" href="tel:+201277177026"><span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2.8c.5-.2 1.1 0 1.4.5l2 3.8c.3.5.2 1.1-.2 1.5L8.2 10a15.2 15.2 0 0 0 5.8 5.8l1.4-1.6c.4-.4 1-.5 1.5-.2l3.8 2c.5.3.7.9.5 1.4l-1 3.1c-.2.6-.8 1-1.4 1C10.2 21.5 2.5 13.8 2.5 4.2c0-.6.4-1.2 1-1.4l3.1-1Z"/></svg></span>+20 1277 177 026</a>
-              <a class="contact-item" href="https://www.linkedin.com/in/abdelrhman-elmsawy" target="_blank" rel="noopener"><span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.2A2.2 2.2 0 1 1 5.2 7.6a2.2 2.2 0 0 1 0-4.4ZM3.4 8.7H7v11.8H3.4V8.7Zm5.8 0h3.45v1.61h.05c.48-.9 1.66-1.85 3.42-1.85 3.66 0 4.34 2.41 4.34 5.54v6.5h-3.6v-5.76c0-1.37-.03-3.13-1.91-3.13-1.91 0-2.2 1.49-2.2 3.03v5.86H9.2V8.7Z"/></svg></span>linkedin.com/in/abdelrhman-elmsawy</a>
-              <a class="contact-item" href="https://github.com/abdelrhman-elmsawy" target="_blank" rel="noopener"><span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.51c.47.09.64-.2.64-.45v-1.74c-2.6.56-3.15-1.1-3.15-1.1-.43-1.1-1.04-1.4-1.04-1.4-.85-.58.07-.57.07-.57.94.07 1.44.97 1.44.97.84 1.43 2.2 1.02 2.74.78.08-.61.33-1.02.6-1.25-2.08-.24-4.27-1.04-4.27-4.64 0-1.03.37-1.86.97-2.52-.1-.24-.42-1.2.09-2.5 0 0 .79-.25 2.6.96A9.1 9.1 0 0 1 12 7.2a9.1 9.1 0 0 1 2.37.32c1.81-1.21 2.6-.96 2.6-.96.51 1.3.19 2.26.09 2.5.6.66.97 1.49.97 2.52 0 3.61-2.2 4.39-4.29 4.62.34.29.64.85.64 1.72v2.64c0 .25.17.54.65.45A9.5 9.5 0 0 0 12 2.5Z"/></svg></span>github.com/abdelrhman-elmsawy</a>
+              <a class="contact-item" href="https://www.linkedin.com/in/abdelrhman-elmsawy" target="_blank" rel="noopener noreferrer"><span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.2A2.2 2.2 0 1 1 5.2 7.6a2.2 2.2 0 0 1 0-4.4ZM3.4 8.7H7v11.8H3.4V8.7Zm5.8 0h3.45v1.61h.05c.48-.9 1.66-1.85 3.42-1.85 3.66 0 4.34 2.41 4.34 5.54v6.5h-3.6v-5.76c0-1.37-.03-3.13-1.91-3.13-1.91 0-2.2 1.49-2.2 3.03v5.86H9.2V8.7Z"/></svg></span>linkedin.com/in/abdelrhman-elmsawy</a>
+              <a class="contact-item" href="https://github.com/abdelrhman-elmsawy" target="_blank" rel="noopener noreferrer"><span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.51c.47.09.64-.2.64-.45v-1.74c-2.6.56-3.15-1.1-3.15-1.1-.43-1.1-1.04-1.4-1.04-1.4-.85-.58.07-.57.07-.57.94.07 1.44.97 1.44.97.84 1.43 2.2 1.02 2.74.78.08-.61.33-1.02.6-1.25-2.08-.24-4.27-1.04-4.27-4.64 0-1.03.37-1.86.97-2.52-.1-.24-.42-1.2.09-2.5 0 0 .79-.25 2.6.96A9.1 9.1 0 0 1 12 7.2a9.1 9.1 0 0 1 2.37.32c1.81-1.21 2.6-.96 2.6-.96.51 1.3.19 2.26.09 2.5.6.66.97 1.49.97 2.52 0 3.61-2.2 4.39-4.29 4.62.34.29.64.85.64 1.72v2.64c0 .25.17.54.65.45A9.5 9.5 0 0 0 12 2.5Z"/></svg></span>github.com/abdelrhman-elmsawy</a>
             </div>
           </div>
           <div class="availability">
-            <div class="status" style="margin:0"><span class="dot"></span> AVAILABLE</div>
+            <div class="status status-flush"><span class="dot" aria-hidden="true"></span> AVAILABLE</div>
             <h3>Ready to learn. Ready to build.</h3>
             <p>Focused on practical network security, vulnerability assessment and penetration testing, with an emphasis on structured technical work and hands-on labs.</p>
-            <div class="hero-actions"><a class="btn btn-primary" href="https://wa.me/201277177026" target="_blank" rel="noopener">WhatsApp →</a><a class="btn" href="mailto:abdelrhman.elmsawy@gmail.com">Email Me →</a></div>
+            <div class="hero-actions"><a class="btn btn-primary" href="https://wa.me/201277177026" target="_blank" rel="noopener noreferrer">WhatsApp →</a><a class="btn" href="mailto:abdelrhman.elmsawy@gmail.com">Email Me →</a></div>
           </div>
         </div>
       </div>
@@ -521,238 +571,90 @@ Controlled environment ready. Choose a workflow command.</div>
       <div class="container">
         <div class="social-heading">
           <div>
-            <div class="eyebrow">// social profiles</div>
+            <div class="eyebrow">// 10 / social profiles</div>
             <h2 id="socialTitle">Find Me <span>Online</span></h2>
           </div>
-          <div class="social-status"><span class="dot"></span> PUBLIC CHANNELS</div>
+          <div class="social-status"><span class="dot" aria-hidden="true"></span> PUBLIC CHANNELS</div>
         </div>
 
         <div class="social-grid">
-          <a class="social-card" href="https://www.linkedin.com/in/abdelrhman-elmsawy" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+          <a class="social-card" href="https://www.linkedin.com/in/abdelrhman-elmsawy" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
             <span class="social-icon linkedin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.2A2.2 2.2 0 1 1 5.2 7.6a2.2 2.2 0 0 1 0-4.4ZM3.4 8.7H7v11.8H3.4V8.7Zm5.8 0h3.45v1.61h.05c.48-.9 1.66-1.85 3.42-1.85 3.66 0 4.34 2.41 4.34 5.54v6.5h-3.6v-5.76c0-1.37-.03-3.13-1.91-3.13-1.91 0-2.2 1.49-2.2 3.03v5.86H9.2V8.7Z"/></svg></span>
-            <span><strong>LinkedIn</strong><small>/in/abdelrhman-elmsawy</small></span><b>↗</b>
+            <span><strong>LinkedIn</strong><small>/in/abdelrhman-elmsawy</small></span><b aria-hidden="true">↗</b>
           </a>
 
-          <a class="social-card" href="https://github.com/abdelrhman-elmsawy" target="_blank" rel="noopener" aria-label="GitHub profile">
-            <span class="social-icon github"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.51c.47.09.64-.2.64-.45v-1.74c-2.6.56-3.15-1.1-3.15-1.1-.43-1.1-1.04-1.4-1.04-1.4-.85-.58.07-.57.07-.57.94.07 1.44.97 1.44.97.84 1.43 2.2 1.02 2.74.78.08-.61.33-1.02.6-1.25-2.08-.24-4.27-1.04-4.27-4.64 0-1.03.37-1.86.97-2.52-.1-.24-.42-1.2.09-2.5 0 0 .79-.25 2.6.96A9.1 9.1 0 0 1 12 7.2a9.1 9.1 0 0 1 2.37.32c1.81-1.21 2.6-.96 2.6-.96.51 1.3.19 2.26.09 2.5.6.66.64 1.72.64 2.64v2.64c0 .25.17.54.65.45A9.5 9.5 0 0 0 12 2.5Z"/></svg></span>
-            <span><strong>GitHub</strong><small>/abdelrhman-elmsawy</small></span><b>↗</b>
+          <a class="social-card" href="https://github.com/abdelrhman-elmsawy" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <span class="social-icon github"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.51c.47.09.64-.2.64-.45v-1.74c-2.6.56-3.15-1.1-3.15-1.1-.43-1.1-1.04-1.4-1.04-1.4-.85-.58.07-.57.07-.57.94.07 1.44.97 1.44.97.84 1.43 2.2 1.02 2.74.78.08-.61.33-1.02.6-1.25-2.08-.24-4.27-1.04-4.27-4.64 0-1.03.37-1.86.97-2.52-.1-.24-.42-1.2.09-2.5 0 0 .79-.25 2.6.96A9.1 9.1 0 0 1 12 7.2a9.1 9.1 0 0 1 2.37.32c1.81-1.21 2.6-.96 2.6-.96.51 1.3.19 2.26.09 2.5.6.66.97 1.49.97 2.52 0 3.61-2.2 4.39-4.29 4.62.34.29.64.85.64 1.72v2.64c0 .25.17.54.65.45A9.5 9.5 0 0 0 12 2.5Z"/></svg></span>
+            <span><strong>GitHub</strong><small>/abdelrhman-elmsawy</small></span><b aria-hidden="true">↗</b>
           </a>
 
-          <a class="social-card" href="https://www.facebook.com/abdelrhman.elmsawy" target="_blank" rel="noopener" aria-label="Facebook profile">
+          <a class="social-card" href="https://www.facebook.com/abdelrhman.elmsawy" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile">
             <span class="social-icon facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.4 21v-8h2.7l.4-3h-3.1V8.1c0-.87.24-1.46 1.5-1.46h1.6V4a21 21 0 0 0-2.34-.12c-2.32 0-3.91 1.42-3.91 4.03V10H9.2v3h3.06v8h1.14Z"/></svg></span>
-            <span><strong>Facebook</strong><small>facebook.com/abdelrhman.elmsawy</small></span><b>↗</b>
+            <span><strong>Facebook</strong><small>facebook.com/abdelrhman.elmsawy</small></span><b aria-hidden="true">↗</b>
           </a>
 
-          <a class="social-card" href="https://www.instagram.com/abdelrhman.elmsawy/" target="_blank" rel="noopener" aria-label="Instagram profile">
+          <a class="social-card" href="https://www.instagram.com/abdelrhman.elmsawy/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">
             <span class="social-icon instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.3 2.8h9.4A4.5 4.5 0 0 1 21.2 7.3v9.4a4.5 4.5 0 0 1-4.5 4.5H7.3a4.5 4.5 0 0 1-4.5-4.5V7.3a4.5 4.5 0 0 1 4.5-4.5Zm0 2A2.5 2.5 0 0 0 4.8 7.3v9.4a2.5 2.5 0 0 0 2.5 2.5h9.4a2.5 2.5 0 0 0 2.5-2.5V7.3a2.5 2.5 0 0 0-2.5-2.5H7.3Zm4.7 2.8a4.4 4.4 0 1 1 0 8.8 4.4 4.4 0 0 1 0-8.8Zm0 2a2.4 2.4 0 1 0 0 4.8 2.4 2.4 0 0 0 0-4.8Zm5.2-2.35a1.05 1.05 0 1 1 0 2.1 1.05 1.05 0 0 1 0-2.1Z"/></svg></span>
-            <span><strong>Instagram</strong><small>instagram.com/abdelrhman.elmsawy</small></span><b>↗</b>
+            <span><strong>Instagram</strong><small>instagram.com/abdelrhman.elmsawy</small></span><b aria-hidden="true">↗</b>
           </a>
 
-          <a class="social-card" href="https://x.com/Abd_elrhman2003" target="_blank" rel="noopener" aria-label="X profile">
+          <a class="social-card" href="https://x.com/Abd_elrhman2003" target="_blank" rel="noopener noreferrer" aria-label="X profile">
             <span class="social-icon x"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4.7l4.25 5.58L17.8 3H20l-6.05 7.1L20.5 21h-4.7l-4.6-6.05L6.1 21H4l6.2-7.58L4 3Zm3.45 1.9H6.6l9.3 14.2h.86L7.45 4.9Z"/></svg></span>
-            <span><strong>X / Twitter</strong><small>x.com/Abd_elrhman2003</small></span><b>↗</b>
+            <span><strong>X / Twitter</strong><small>x.com/Abd_elrhman2003</small></span><b aria-hidden="true">↗</b>
           </a>
 
-          <a class="social-card" href="https://www.tiktok.com/@abdelrhman.elmsawy" target="_blank" rel="noopener" aria-label="TikTok profile">
+          <a class="social-card" href="https://www.tiktok.com/@abdelrhman.elmsawy" target="_blank" rel="noopener noreferrer" aria-label="TikTok profile">
             <span class="social-icon tiktok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.2 3h3c.2 1.55 1.08 2.9 2.8 3.7v3.05c-1.02-.02-2.02-.27-2.9-.73v5.1c0 4.18-2.75 6.88-6.67 6.88A5.93 5.93 0 0 1 4.5 15c0-3.22 2.45-5.83 5.7-6.07v3.14A2.9 2.9 0 0 0 7.7 15c0 1.43 1.2 2.55 2.73 2.55 1.68 0 2.77-1.1 2.77-3.2V3Z"/></svg></span>
-            <span><strong>TikTok</strong><small>tiktok.com/@abdelrhman.elmsawy</small></span><b>↗</b>
+            <span><strong>TikTok</strong><small>tiktok.com/@abdelrhman.elmsawy</small></span><b aria-hidden="true">↗</b>
           </a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer><span class="footer-brand"><img src="ae-logo.svg" alt="" aria-hidden="true"> <span>Abdelrhman Elmsawy</span></span> · Network Security & Cybersecurity Portfolio · © <span id="year"></span></footer>
+  <footer><span class="footer-brand"><img src="ae-logo.svg" width="18" height="18" loading="lazy" decoding="async" alt="" aria-hidden="true"> <span>Abdelrhman Elmsawy</span></span> · Network Security &amp; Cybersecurity Portfolio · © <span id="year"></span></footer>
 
-  <button class="icon-btn" id="top" aria-label="Back to top">↑</button>
+  <button type="button" class="icon-btn" id="top" aria-label="Back to top">↑</button>
 
-  <div class="modal" id="modal" aria-hidden="true">
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
     <div class="modal-box">
-      <button class="icon-btn modal-close" id="modalClose" aria-label="Close">×</button>
+      <button type="button" class="icon-btn modal-close" id="modalClose" aria-label="Close project details">×</button>
       <div class="eyebrow" id="modalTag">// project</div>
       <h3 id="modalTitle"></h3>
       <p id="modalText"></p>
       <ul id="modalList"></ul>
       <div class="modal-project-grid">
         <div class="modal-evidence">
-          <div class="eyebrow">// visual evidence</div>
-          <div id="modalMedia" class="modal-media">PROJECT SCREENSHOT / LAB CAPTURE</div>
+          <div class="eyebrow">// project overview</div>
+          <div id="modalMedia" class="modal-media"></div>
         </div>
         <div class="modal-side">
           <div class="eyebrow">// stack</div>
           <div id="modalTools" class="mini-grid chips"></div>
-          <a id="modalRepo" class="btn" href="#" target="_blank" rel="noopener" style="margin-top:12px;display:none">⌘ Open GitHub Repository</a>
+          <a id="modalRepo" class="btn modal-repo-btn hidden" href="#" target="_blank" rel="noopener noreferrer">⌘ Open GitHub Repository</a>
           <span id="modalRepoPending" class="repo-pending">⌘ GitHub repository pending</span>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="modal" id="certModal" aria-hidden="true">
-    <div class="modal-box" style="width:min(1000px,100%);height:min(88vh,900px);padding:14px;display:flex;flex-direction:column">
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 4px 12px">
-        <div><div class="eyebrow">// verified credential</div><h3 style="font-size:17px;margin-top:3px">Certificate Viewer</h3></div>
-        <div style="display:flex;gap:8px;align-items:center"><a id="certOpen" class="btn" href="#" target="_blank" rel="noopener" style="font-size:10px">OPEN PDF ↗</a><button class="icon-btn" id="certClose" aria-label="Close certificate">×</button></div>
-      </div>
-      <div id="certStatus" style="display:none;margin:0 0 8px;padding:10px;border:1px solid rgba(255,180,0,.2);border-radius:9px;color:var(--muted);font:10px 'Share Tech Mono'">Certificate PDF path is ready — add the completed certificate file to the certificates/ folder.</div>
-      <iframe id="certFrame" title="Certificate PDF" style="width:100%;height:100%;min-height:55vh;border:1px solid var(--line);border-radius:10px;background:#fff"></iframe>
-    </div>
-  </div>
-
-  <div class="palette" id="palette" aria-hidden="true">
+  <div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Command palette" aria-hidden="true">
     <div class="palette-box">
-      <input id="commandInput" placeholder="Type a command…" autocomplete="off">
-      <div class="commands" id="commands">
-        <div class="command" data-action="projects">Open Projects <kbd>↵</kbd></div>
-        <div class="command" data-action="expertise">Open Security Focus <kbd>↵</kbd></div>
-        <div class="command" data-action="services">Open Services <kbd>↵</kbd></div>
-        <div class="command" data-action="lab">Open Security Lab <kbd>↵</kbd></div>
-        <div class="command" data-action="contact">Go to Contact</div>
-        <div class="command" data-action="theme">Toggle Theme</div>
-        <div class="command" data-action="cv">Download CV</div>
+      <label class="sr-only" for="commandInput">Search commands</label>
+      <input id="commandInput" type="search" placeholder="Type a command…" aria-label="Search commands" autocomplete="off">
+      <div class="commands" id="commands" role="listbox" aria-label="Available commands">
+        <button type="button" class="command" role="option" aria-selected="false" data-action="projects"><span>Open Projects</span><kbd>↵</kbd></button>
+        <button type="button" class="command" role="option" aria-selected="false" data-action="expertise"><span>Open Security Focus</span><kbd>↵</kbd></button>
+        <button type="button" class="command" role="option" aria-selected="false" data-action="services"><span>Open Services</span><kbd>↵</kbd></button>
+        <button type="button" class="command" role="option" aria-selected="false" data-action="lab"><span>Open Security Lab</span><kbd>↵</kbd></button>
+        <button type="button" class="command" role="option" aria-selected="false" data-action="contact"><span>Go to Contact</span><kbd>↵</kbd></button>
+        <button type="button" class="command" role="option" aria-selected="false" data-action="theme"><span>Toggle Theme</span><kbd>↵</kbd></button>
+        <button type="button" class="command" role="option" aria-selected="false" data-action="cv"><span>Download CV</span><kbd>↵</kbd></button>
       </div>
+      <div class="palette-empty hidden" id="paletteEmpty" role="status" aria-live="polite">No matching commands found.</div>
     </div>
   </div>
 
-  <script>
-    const EMAIL="abdelrhman.elmsawy@gmail.com";
-    document.getElementById("year").textContent=new Date().getFullYear();
-
-    // Theme
-    let savedTheme="";
-    try{savedTheme=localStorage.getItem("ae-theme")||""}catch(e){}
-    if(savedTheme) document.documentElement.dataset.theme=savedTheme;
-    const themeBtn=document.getElementById("themeBtn");
-    function updateThemeIcon(){themeBtn.textContent=document.documentElement.dataset.theme==="light"?"☀":"☾"}
-    updateThemeIcon();
-    themeBtn.onclick=()=>{const next=document.documentElement.dataset.theme==="light"?"":"light"; if(next)document.documentElement.dataset.theme=next;else delete document.documentElement.dataset.theme; try{localStorage.setItem("ae-theme",next)}catch(e){}updateThemeIcon()};
-
-    // Mobile menu + navbar state
-    const nav=document.querySelector("nav"), menuBtn=document.getElementById("menuBtn"), navLinks=document.getElementById("navLinks");
-    function closeMobileMenu(){navLinks.classList.remove("mobile-open");document.body.classList.remove("nav-open");menuBtn.setAttribute("aria-expanded","false")}
-    menuBtn.setAttribute("aria-expanded","false");
-    menuBtn.onclick=()=>{const open=navLinks.classList.toggle("mobile-open");document.body.classList.toggle("nav-open",open);menuBtn.setAttribute("aria-expanded",String(open))};
-    document.querySelectorAll(".nav-links a").forEach(a=>a.onclick=closeMobileMenu);
-    addEventListener("scroll",()=>nav.classList.toggle("scrolled",scrollY>24),{passive:true});
-    nav.classList.toggle("scrolled",scrollY>24);
-
-    // Scroll progress + back-to-top + active nav
-    const progress=document.getElementById("progress"), topBtn=document.getElementById("top");
-    addEventListener("scroll",()=>{
-      const h=Math.max(1,document.documentElement.scrollHeight-innerHeight);
-      progress.style.width=(Math.min(100,Math.max(0,scrollY/h*100)))+"%";
-      topBtn.classList.toggle("show",scrollY>600);
-    });
-    topBtn.onclick=()=>scrollTo({top:0,behavior:"smooth"});
-
-    const sections=[...document.querySelectorAll("main section[id]")];
-    const navAnchors=[...document.querySelectorAll(".nav-links a")];
-    const navObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)navAnchors.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-35% 0px -55% 0px"});
-    sections.forEach(s=>navObs.observe(s));
-
-    // Reveal
-    const revealObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");revealObs.unobserve(e.target)}}),{threshold:.12});
-    document.querySelectorAll(".reveal").forEach(e=>revealObs.observe(e));
-
-    // Count stats
-    const statObs=new IntersectionObserver(es=>es.forEach(e=>{
-      if(e.isIntersecting){
-        document.querySelectorAll("[data-count]").forEach(el=>{
-          const target=Number(el.dataset.count);const suffix=el.dataset.suffix||"";let n=0;const step=Math.max(1,Math.ceil(target/35));
-          const timer=setInterval(()=>{n=Math.min(target,n+step);el.textContent=n+suffix;if(n>=target)clearInterval(timer)},28);
-        });statObs.disconnect();
-      }
-    }),{threshold:.4});
-    statObs.observe(document.querySelector(".stats"));
-
-    // Terminal
-    const logs=[
-      ["log-dim","[sys] booting security profile console…"],
-      ["log-ok","[ok]  profile loaded — Abdelrhman Elmsawy"],
-      ["log-info","[edu] Communications & Computer Engineering / 2027"],
-      ["log-info","[net] routing · switching · VLAN · OSPF · NAT/PAT"],
-      ["log-ok","[fw]  firewall & access-control concepts loaded"],
-      ["log-info","[scan] vulnerability assessment workflow ready"],
-      ["log-info","[enum] reconnaissance + enumeration"],
-      ["log-ok","[tool] Nmap / Wireshark / Burp Suite / Metasploit"],
-      ["log-warn","[lab] controlled penetration-testing environment"],
-      ["log-ok","[train] DEPI Infrastructure & Security — COMPLETED / CERTIFICATE PENDING"],
-      ["log-info","[focus] cybersecurity / network security / networking"],
-      ["log-ok","[ready] expertise · projects · services · lab available"],
-      ["log-dim","[sys] session active ▋"]
-    ];
-    const out=document.getElementById("terminalOutput");let li=0;
-    function addLog(){const [cls,txt]=logs[li%logs.length];const d=document.createElement("div");d.className=cls;d.textContent=txt;out.appendChild(d);while(out.children.length>24)out.removeChild(out.firstElementChild);out.scrollTop=out.scrollHeight;li++;setTimeout(addLog,li%logs.length===0?2600:500+Math.random()*500)}
-    setTimeout(addLog,300);
-
-
-    // Phase 2 — interactive controlled lab console
-    const labOutput=document.getElementById("labOutput");
-    const labMessages={
-      recon:"$ recon\n[ok] Authorized lab scope loaded\n[ok] Host discovery workflow ready\n[next] Enumerate exposed services before assessment.",
-      enum:"$ enum\n[ok] Service enumeration workflow ready\n[info] Collect ports, versions and banners\n[next] Correlate findings with known weaknesses.",
-      scan:"$ vuln-scan\n[ok] Assessment workflow initialized\n[info] Review evidence, severity and affected assets\n[next] Validate findings manually in the lab.",
-      report:"$ report\n[ok] Reporting template ready\n[info] Finding → evidence → impact → remediation\n[next] Keep conclusions tied to observed evidence."
-    };
-    document.querySelectorAll("[data-lab-cmd]").forEach(btn=>btn.onclick=()=>{labOutput.textContent=labMessages[btn.dataset.labCmd]||"$ lab --help\nNo command selected."});
-
-    // Project filters/search
-    const cards=[...document.querySelectorAll(".project")], filters=[...document.querySelectorAll(".filter")], search=document.getElementById("projectSearch");
-    let active="all";
-    function renderProjects(){const q=(search.value||"").toLowerCase().trim();cards.forEach(c=>{const categories=(c.dataset.category||"").toLowerCase().split(/\s+/).filter(Boolean);const okCat=active==="all"||categories.includes(active);const okSearch=(c.dataset.search||"").toLowerCase().includes(q);c.classList.toggle("hidden",!(okCat&&okSearch))})}
-    filters.forEach(f=>f.onclick=()=>{filters.forEach(x=>x.classList.remove("active"));f.classList.add("active");active=f.dataset.filter;renderProjects()});
-    search.oninput=renderProjects;
-
-    // Open attached project reports when a project card is clicked
-    document.querySelectorAll('.project[data-project-file], .project[data-project-live]').forEach(card=>{
-      const openProject=()=>window.open(card.dataset.projectFile||card.dataset.projectLive,'_blank','noopener');
-      card.addEventListener('click',e=>{if(e.target.closest('button,a,input')) return;openProject()});
-      card.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ') && !e.target.closest('button,a,input')){e.preventDefault();openProject()}});
-    });
-
-    // Project details modal
-    const projectData={
-      hashcrypt:{tag:"CYBERSECURITY TOOLKIT",title:"HashCrypt — Hash Identification & Password-Auditing Toolkit",text:"An open-source toolkit built primarily with Python for hash-format identification and bounded password-auditing workflows in coursework, controlled labs and explicitly authorized assessments. It compares candidate values against supplied hashes; it does not decrypt hashes.",list:["Hash identification using format markers, digest length and character composition.","Bounded dictionary and brute-force candidate searches, including mixed-algorithm hashlists.","CLI and Astro + React dashboard with local Flask serving and SQLite audit history.","Experimental Rust backend for selected asynchronous workflows."],tools:["Python","Rust","Astro + React","Flask","SQLite"],repo:"https://github.com/abdelrhman-elmsawy/HashCrypt"},
-      numera:{tag:"SOFTWARE / NUMERICAL COMPUTING",title:"Numera — Numerical Analysis & Computing Workspace",text:"A browser-based numerical computing workspace for ordinary differential equation initial-value problems and rectangular elliptic Poisson/Laplace boundary-value problems.",list:["ODE methods: Forward Euler, Modified Euler / Heun, explicit midpoint RK2, classical RK4, and Taylor methods of selectable order 2–8.","Elliptic PDE solver using a five-point finite-difference stencil and lexicographic Gauss–Seidel iteration with residual-based convergence checks.","Step-by-step calculations, iteration tables, solution plots, 2D grid visualization, CSV export and browser print-to-PDF.","Automated numerical regression tests and responsive Playwright browser tests; all calculations run client-side."],tools:["React","JavaScript","Vite","Math.js","Playwright","GitHub Actions"],repo:"https://github.com/abdelrhman-elmsawy/Numera"},
-      security:{tag:"NETWORK SECURITY",title:"Network Security Implementation",text:"A Cisco Packet Tracer network implementation covering IP addressing, routing, DHCP, NAT and ACL-based access control.",list:["Configured firewall and access-control concepts in a simulated environment.","Identified common security threats and applied basic mitigation strategies.","Produced technical documentation covering design, configurations and testing results."],tools:["Firewall","ACL","Access Control","Threat Mitigation"],repo:""},
-      network:{tag:"NETWORK INFRASTRUCTURE",title:"Enterprise Network Design",text:"A hands-on Cisco Packet Tracer implementation covering IP addressing, DHCP, OSPF routing, SSH/Telnet access and device security.",list:["Applied subnetting, VLAN segmentation, DHCP and OSPF.","Implemented NAT/PAT, SSH/Telnet, ACLs, Port Security and DHCP Snooping concepts.","Validated connectivity and performed troubleshooting for reliable communication."],tools:["Cisco Packet Tracer","VLAN","OSPF","NAT/PAT","ACL","DHCP"],repo:""},
-      pentest:{tag:"SECURITY LAB",title:"Network Security & Pentesting Lab",text:"A controlled lab for practicing reconnaissance, enumeration, vulnerability assessment and basic exploitation workflows.",list:["Used Nmap and Wireshark for network discovery and traffic analysis.","Practiced simulated web/network security testing with Burp Suite and Metasploit.","Documented findings, testing results and basic remediation recommendations."],tools:["Nmap","Wireshark","Burp Suite","Metasploit","Kali Linux"],repo:""}
-    };
-    const modal=document.getElementById("modal");
-    document.querySelectorAll(".details").forEach(b=>b.onclick=()=>{
-      const d=projectData[b.dataset.project];
-      document.getElementById("modalTag").textContent="// "+d.tag;
-      document.getElementById("modalTitle").textContent=d.title;
-      document.getElementById("modalText").textContent=d.text;
-      document.getElementById("modalList").innerHTML=d.list.map(x=>"<li>"+x+"</li>").join("");
-      document.getElementById("modalTools").innerHTML=d.tools.map(x=>"<span class='chip'>"+x+"</span>").join("");
-      const repo=document.getElementById("modalRepo"), pending=document.getElementById("modalRepoPending");
-      if(d.repo){repo.href=d.repo;repo.style.display="inline-flex";pending.style.display="none"}else{repo.style.display="none";pending.style.display="block"}
-      modal.classList.add("open");modal.setAttribute("aria-hidden","false");
-    });
-    function closeModal(){
-  if(document.activeElement && modal.contains(document.activeElement)){
-    const opener=document.querySelector('.details:focus') || document.querySelector('.details');
-    if(opener) opener.focus();
-    else document.getElementById("projects")?.focus?.();
-  }
-  modal.classList.remove("open");
-  modal.setAttribute("aria-hidden","true");
-}
-    document.getElementById("modalClose").onclick=closeModal;modal.onclick=e=>{if(e.target===modal)closeModal()};    // Certificate links use direct PDF anchors; no JavaScript is required.
-    // Command palette
-    const palette=document.getElementById("palette"), paletteInput=document.getElementById("commandInput");
-    function openPalette(){palette.classList.add("open");palette.setAttribute("aria-hidden","false");paletteInput.value="";setTimeout(()=>paletteInput.focus(),30)}
-    function closePalette(){palette.classList.remove("open");palette.setAttribute("aria-hidden","true")}
-    document.getElementById("paletteBtn").onclick=openPalette;
-    palette.onclick=e=>{if(e.target===palette)closePalette()};
-    document.addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();openPalette()}if(e.key==="Escape"){closePalette();closeModal();}});
-    document.querySelectorAll(".command").forEach(c=>c.onclick=()=>{const a=c.dataset.action;if(a==="theme")themeBtn.click();if(a==="cv")location.href="cv.pdf";if(a==="projects")location.href="#projects";if(a==="expertise")location.href="#expertise";if(a==="services")location.href="#services";if(a==="lab")location.href="#lab";if(a==="contact")location.href="#contact";closePalette()});
-    paletteInput.oninput=()=>{const q=paletteInput.value.toLowerCase();document.querySelectorAll(".command").forEach(c=>c.style.display=c.textContent.toLowerCase().includes(q)?"flex":"none")};
-    paletteInput.onkeydown=e=>{if(e.key==="Enter"){document.querySelector('.command[style*="flex"]')?.click()}};
-
-    // Prevent broken image from taking layout space
-    document.querySelectorAll("img").forEach(img=>img.addEventListener("error",()=>img.style.display="none"));
-  </script>
+  <script src="./app.js" defer></script>
 </body>
 </html>

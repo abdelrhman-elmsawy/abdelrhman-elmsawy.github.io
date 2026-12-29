@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#07110d">
+  <title>404 — Page Not Found | Abdelrhman Elmsawy</title>
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Orbitron:wght@700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./phase5.css">
+  <script src="./theme-init.js"></script>
+  <style>
+    .not-found{min-height:100svh;display:grid;place-items:center;padding:40px 20px;text-align:center}
+    .not-found-box{max-width:560px;padding:38px 28px;border:1px solid var(--line);border-radius:20px;background:var(--panel);box-shadow:var(--shadow)}
+    .not-found-code{font:900 clamp(56px,14vw,92px)/1 Orbitron,sans-serif;margin:10px 0 12px}
+    .not-found-box p{color:var(--muted);font-size:15px;margin:12px 0 26px}
+    .not-found-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+  <main class="not-found">
+    <div class="not-found-box">
+      <div class="eyebrow">// status 404 · route not found</div>
+      <h1 class="not-found-code"><span class="gradient">404</span></h1>
+      <p>The page or resource you requested does not exist on this portfolio. Use the links below to return to the homepage or browse projects.</p>
+      <div class="not-found-actions">
+        <a class="btn btn-primary" href="./">← Back to Portfolio</a>
+        <a class="btn" href="./#projects">View Projects</a>
+        <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch to light theme" aria-pressed="false">☾</button>
+      </div>
+    </div>
+  </main>
+  <script src="./app.js" defer></script>
+</body>
+</html>
