@@ -278,64 +278,89 @@
     }
   }
 
-  // Hero terminal (pauses when offscreen, tab hidden, or reduced motion)
+  // Hero terminal (structured columns, instant initial boot lines, live cursor, pauses offscreen)
   const terminalOut = document.getElementById("terminalOutput");
   if (terminalOut) {
     const logs = [
-      ["log-dim", "[sys] booting security profile console…"],
-      ["log-ok", "[ok]  profile loaded — Abdelrhman Elmsawy"],
-      ["log-info", "[edu] Communications & Computer Engineering / 2027"],
-      ["log-info", "[net] routing · switching · VLAN · OSPF · NAT/PAT"],
-      ["log-ok", "[fw]  firewall & access-control concepts loaded"],
-      ["log-info", "[scan] vulnerability assessment workflow ready"],
-      ["log-info", "[enum] reconnaissance + enumeration"],
-      ["log-ok", "[tool] Nmap / Wireshark / Burp Suite / Metasploit"],
-      ["log-warn", "[lab] controlled penetration-testing environment"],
-      ["log-ok", "[train] DEPI Infrastructure & Security — COMPLETED / CERTIFICATE PENDING"],
-      ["log-info", "[focus] cybersecurity / network security / networking"],
-      ["log-ok", "[ready] expertise · projects · services · lab available"],
-      ["log-dim", "[sys] session active ▋"],
+      ["log-dim", "[sys]", "booting security profile console…"],
+      ["log-ok", "[ok]", "profile loaded — Abdelrhman Elmsawy"],
+      ["log-info", "[edu]", "Communications & Computer Engineering / 2027"],
+      ["log-info", "[net]", "routing · switching · VLAN · OSPF · NAT/PAT"],
+      ["log-ok", "[fw]", "firewall & access-control concepts loaded"],
+      ["log-info", "[scan]", "vulnerability assessment workflow ready"],
+      ["log-info", "[enum]", "reconnaissance + enumeration"],
+      ["log-ok", "[tool]", "Nmap / Wireshark / Burp Suite / Metasploit"],
+      ["log-warn", "[lab]", "controlled penetration-testing environment"],
+      ["log-ok", "[train]", "DEPI Infrastructure & Security — COMPLETED / CERTIFICATE PENDING"],
+      ["log-info", "[focus]", "cybersecurity / network security / networking"],
+      ["log-ok", "[ready]", "expertise · projects · services · lab available"],
+      ["log-dim", "[sys]", "session active"],
     ];
 
-    const appendLine = (cls, txt) => {
-      const d = document.createElement("div");
-      d.className = cls;
-      d.textContent = txt;
-      terminalOut.appendChild(d);
-      while (terminalOut.children.length > 24) {
-        terminalOut.removeChild(terminalOut.firstElementChild);
+    const appendLine = (cls, tag, msg, withCursor = false) => {
+      const row = document.createElement("div");
+      row.className = "term-line " + cls;
+
+      const tagEl = document.createElement("span");
+      tagEl.className = "term-tag";
+      tagEl.textContent = tag;
+
+      const msgEl = document.createElement("span");
+      msgEl.className = "term-msg";
+      msgEl.textContent = msg;
+
+      if (withCursor) {
+        const cur = document.createElement("span");
+        cur.className = "cursor";
+        cur.setAttribute("aria-hidden", "true");
+        msgEl.appendChild(cur);
       }
+
+      row.appendChild(tagEl);
+      row.appendChild(msgEl);
+      terminalOut.appendChild(row);
       terminalOut.scrollTop = terminalOut.scrollHeight;
     };
 
     if (prefersReducedMotion()) {
-      logs.forEach(([cls, txt]) => appendLine(cls, txt));
+      logs.forEach(([cls, tag, msg], idx) => appendLine(cls, tag, msg, idx === logs.length - 1));
     } else {
+      // Pre-populate first 3 boot lines immediately so the terminal never appears empty on load
       let li = 0;
+      const initialCount = 3;
+      while (li < initialCount && li < logs.length) {
+        const [cls, tag, msg] = logs[li];
+        appendLine(cls, tag, msg, false);
+        li += 1;
+      }
+
       let timerId = null;
       let isVisible = true;
 
       const scheduleNext = (delay) => {
         if (timerId) window.clearTimeout(timerId);
-        if (!isVisible || document.hidden) return;
+        if (!isVisible || document.hidden || li >= logs.length) return;
         timerId = window.setTimeout(tick, delay);
       };
 
       const tick = () => {
         timerId = null;
-        if (!isVisible || document.hidden) return;
-        const [cls, txt] = logs[li % logs.length];
-        appendLine(cls, txt);
+        if (!isVisible || document.hidden || li >= logs.length) return;
+        const [cls, tag, msg] = logs[li];
+        const isLast = li === logs.length - 1;
+        appendLine(cls, tag, msg, isLast);
         li += 1;
-        scheduleNext(li % logs.length === 0 ? 2600 : 500 + Math.random() * 500);
+        if (!isLast) {
+          scheduleNext(340 + Math.random() * 260);
+        }
       };
 
       if ("IntersectionObserver" in window) {
         const termObs = new IntersectionObserver(
           (entries) => {
             isVisible = Boolean(entries[0]?.isIntersecting);
-            if (isVisible && !document.hidden && !timerId) {
-              scheduleNext(300);
+            if (isVisible && !document.hidden && !timerId && li < logs.length) {
+              scheduleNext(260);
             } else if (!isVisible && timerId) {
               window.clearTimeout(timerId);
               timerId = null;
@@ -350,12 +375,12 @@
         if (document.hidden && timerId) {
           window.clearTimeout(timerId);
           timerId = null;
-        } else if (!document.hidden && isVisible && !timerId) {
-          scheduleNext(350);
+        } else if (!document.hidden && isVisible && !timerId && li < logs.length) {
+          scheduleNext(300);
         }
       });
 
-      scheduleNext(300);
+      scheduleNext(320);
     }
   }
 
